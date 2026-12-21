@@ -331,11 +331,23 @@ private fun QuickPopup(c: HostContext) {
 /** The popup right of the hotbar: the apps you added, opening on the top screen like any app. */
 @Composable
 private fun ToolsPopup(c: HostContext) {
-    val names = c.contentState.apps.associate { it.id to it.name }
+    val names = androidx.compose.runtime.remember(c.contentState.apps) { c.contentState.apps.associate { it.id to it.name } }
     val waiting by c.store.appUpdates.available.collectAsStateWithLifecycle()
     val apps =
-        c.contentState.toolApps.mapNotNull { pkg ->
-            names[pkg]?.let { ToolApp(pkg, it, update = waiting.any { u -> u.id == AppUpdates.TOOL + c.store.appUpdates.toolIdOf(pkg) }) }
+        androidx.compose.runtime.remember(names, waiting, c.contentState.toolApps) {
+            c.contentState.toolApps.mapNotNull { pkg ->
+                names[pkg]?.let {
+                    ToolApp(
+                        pkg,
+                        it,
+                        update =
+                            waiting.any {
+                                    u ->
+                                u.id == AppUpdates.TOOL + c.store.appUpdates.toolIdOf(pkg)
+                            },
+                    )
+                }
+            }
         }
     ToolsPanel(
         apps,

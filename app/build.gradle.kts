@@ -19,8 +19,8 @@ android {
         applicationId = "dev.yggdrasil.launcher"
         minSdk = 33
         targetSdk = 33
-        versionCode = 36
-        versionName = "0.23.0"
+        versionCode = 37
+        versionName = "0.23.1"
         // The ScreenScraper developer pair, from the CI secrets. Builds made without them get blanks and ask for the pair.
         buildConfigField("String", "SS_DEV_ID", buildSecret("YGG_SS_DEV_ID"))
         buildConfigField("String", "SS_DEV_PASSWORD", buildSecret("YGG_SS_DEV_PASSWORD"))

@@ -3,6 +3,7 @@ package dev.yggdrasil.app
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
+import android.os.SystemClock
 import dagger.hilt.android.qualifiers.ApplicationContext
 import dev.yggdrasil.core.data.ContentRepository
 import dev.yggdrasil.core.model.InstallStage
@@ -53,6 +54,7 @@ class ToolsControl
 
         /** Reads which tools are on the device. Also adds a Play Store app to the Tools popup once it has arrived. */
         fun refresh() {
+            installedPackages(fresh = true)
             awaitingStore.filter { id -> packageOf(id) != null }.forEach { id ->
                 awaitingStore -= id
                 addToTools(packageOf(id))
@@ -82,7 +84,7 @@ class ToolsControl
             val pkg = def.packages.firstOrNull()
             return if (url != null) {
                 if (!installer.running.value) {
-                    before[id] = installedPackages()
+                    before[id] = installedPackages(fresh = true)
                     installer.startUrl(PREFIX + id, def.name, url, displayId, def.release)
                 }
                 null
@@ -97,7 +99,7 @@ class ToolsControl
 
         private fun finished(id: String) {
             val def = ToolCatalog.all.firstOrNull { it.id == id } ?: return
-            val added = installedPackages() - before.remove(id).orEmpty()
+            val added = installedPackages(fresh = true) - before.remove(id).orEmpty()
             val pkg = added.singleOrNull() ?: def.packages.firstOrNull { it in installedPackages() }
             if (pkg != null) {
                 prefs.edit().putString(PKG + id, pkg).apply()
@@ -121,10 +123,26 @@ class ToolsControl
             return saved?.takeIf { it in here } ?: ToolCatalog.all.firstOrNull { it.id == id }?.packages?.firstOrNull { it in here }
         }
 
-        private fun installedPackages(): Set<String> = context.packageManager.getInstalledPackages(0).map { it.packageName }.toSet()
+        private var cachedPackages: Set<String> = emptySet()
+        private var cachedAt = 0L
+
+        /**
+         * Every package on the device. Reading them is a slow call, and the Tools popup asks once per tool per redraw, which made it open
+         * in seconds. So the answer is kept for a few seconds; [fresh] reads it again (when an install may have changed it).
+         */
+        @Synchronized
+        private fun installedPackages(fresh: Boolean = false): Set<String> {
+            val now = SystemClock.elapsedRealtime()
+            if (fresh || cachedAt == 0L || now - cachedAt > PACKAGE_CACHE_MS) {
+                cachedPackages = context.packageManager.getInstalledPackages(0).map { it.packageName }.toSet()
+                cachedAt = now
+            }
+            return cachedPackages
+        }
 
         private companion object {
             const val PREFIX = "tool."
             const val PKG = "pkg."
+            const val PACKAGE_CACHE_MS = 5_000L
         }
     }
