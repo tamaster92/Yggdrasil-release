@@ -1,0 +1,13 @@
+# DuckStation (PlayStation 1), installed from the Play Store, so there is no download address here.
+# EmulationActivity is exported and takes the game as a bootPath extra: a .cue, .m3u, .chd, .pbp or .iso path. It needs a PS1 BIOS in its
+# own bios folder (Open DuckStation, then Settings, BIOS) and says "No BIOS image found" until one is there.
+id: duckstation
+name: DuckStation
+package: com.github.stenzek.duckstation
+systems: [ps1]
+source:
+  store: play
+launch:
+  activity: com.github.stenzek.duckstation.EmulationActivity
+extras:
+  bootPath: "{path}"

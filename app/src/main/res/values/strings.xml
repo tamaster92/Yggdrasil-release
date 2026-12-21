@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hotkey_service_label">Yggdrasil overlay hotkey</string>
+    <string name="now_playing_service_label">Yggdrasil Now playing</string>
+    <string name="hotkey_service_description">Lets Yggdrasil notice your overlay button combination while a game is running, so it can open the in-game overlay. It reads button presses only and does not store or send them.</string>
+</resources>

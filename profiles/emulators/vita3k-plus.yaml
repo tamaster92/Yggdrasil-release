@@ -1,0 +1,19 @@
+# Vita3K+ (PS Vita), github.com/nckstwrt/Vita3K-Plus, GPL-2.0. Releases are about 25 MB.
+# Emulator is the exported game activity. It starts the title named in a title_id string extra (it runs "-r <title id>").
+# Games are not started from a file: they have to be installed inside Vita3K+ first (Install App), with the firmware set up.
+# A Vita game in ROMs/vita is a small shortcut file (.dpt) holding the title id, for example "[vita_game_id] PCSA00011".
+# {titleid} is filled from that file, and the launch fails if the file has no title id.
+id: vita3k-plus
+name: Vita3K+
+package: org.vita3kplus.emulator
+systems: [vita]
+source:
+  url: https://github.com/nckstwrt/Vita3K-Plus/releases/download/v1.4-Corrected/Vita3k-Plus-v1.4.apk
+  sizeMb: 25
+  github: nckstwrt/Vita3K-Plus
+  asset: Vita3k-Plus-.*\.apk
+launch:
+  activity: org.vita3k.emulator.Emulator
+  data: none
+extras:
+  title_id: "{titleid}"

@@ -1,0 +1,17 @@
+# Cemu Plus (Wii U) for Android: github.com/danielcamilo1/cemu-plus, a fork of the SSimco and SapphireRhodonite ports with dual-screen support and
+# Lossless Scaling frame generation; MPL-2.0, releases of about 33 MB. Its app id is info.cemu.cemuplus, so it installs next to the Cemu fork.
+# The activity keeps the old class name info.cemu.cemu.emulation.EmulationActivity (the Kotlin namespace), exported, and takes the game as VIEW data,
+# a granted content:// link (.wud, .wux, .wua, .wuhb), or a LaunchPath string extra named after the app id.
+id: cemu-plus
+name: Cemu Plus
+package: info.cemu.cemuplus
+systems: [wiiu]
+source:
+  url: https://github.com/danielcamilo1/cemu-plus/releases/download/v0.4.1/Cemu-Plus-0.4.1.apk
+  sizeMb: 33
+  github: danielcamilo1/cemu-plus
+  asset: Cemu-Plus-.*\.apk
+launch:
+  activity: info.cemu.cemu.emulation.EmulationActivity
+  action: android.intent.action.VIEW
+  data: content

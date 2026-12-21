@@ -1,0 +1,111 @@
+name: Release
+
+# Builds the signed release APK and attaches it to a private GitHub Release.
+# Cut a release by pushing a tag that matches versionName in app/build.gradle.kts:
+#   git tag v0.9.2 && git push origin v0.9.2
+# Run it by hand from the Actions tab to check the signing without publishing (the APK is kept as an artifact).
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      YGG_KEYSTORE_PASSWORD: ${{ secrets.YGG_KEYSTORE_PASSWORD }}
+      YGG_KEY_ALIAS: ${{ secrets.YGG_KEY_ALIAS }}
+      YGG_KEY_PASSWORD: ${{ secrets.YGG_KEY_PASSWORD }}
+      KEYSTORE_B64: ${{ secrets.YGG_KEYSTORE_FILE }}
+      YGG_SS_DEV_ID: ${{ secrets.YGG_SS_DEV_ID }}
+      YGG_SS_DEV_PASSWORD: ${{ secrets.YGG_SS_DEV_PASSWORD }}
+      YGG_FEEDBACK_URL: ${{ secrets.YGG_FEEDBACK_URL }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Check the signing secrets exist
+        run: |
+          missing=""
+          [ -n "$KEYSTORE_B64" ] || missing="$missing YGG_KEYSTORE_FILE"
+          [ -n "$YGG_KEYSTORE_PASSWORD" ] || missing="$missing YGG_KEYSTORE_PASSWORD"
+          [ -n "$YGG_KEY_ALIAS" ] || missing="$missing YGG_KEY_ALIAS"
+          [ -n "$YGG_KEY_PASSWORD" ] || missing="$missing YGG_KEY_PASSWORD"
+          if [ -n "$missing" ]; then
+            echo "::error::Missing repository secrets:$missing. Add them under Settings, Secrets and variables, Actions."
+            exit 1
+          fi
+
+      - name: Check the tag matches the app version
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: |
+          version=$(sed -n 's/.*versionName = "\(.*\)".*/\1/p' app/build.gradle.kts | head -1)
+          if [ "${GITHUB_REF_NAME#v}" != "$version" ]; then
+            echo "::error::Tag $GITHUB_REF_NAME does not match versionName $version in app/build.gradle.kts."
+            exit 1
+          fi
+
+      - name: Lint and tests
+        run: ./gradlew ktlintCheck detekt test --console=plain
+
+      - name: Decode the keystore
+        run: |
+          echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/release.keystore"
+          echo "YGG_KEYSTORE_FILE=$RUNNER_TEMP/release.keystore" >> "$GITHUB_ENV"
+
+      - name: Build the signed release APK
+        run: |
+          # Only the private development repository gets the developer tools; the public release repository does not.
+          case "$GITHUB_REPOSITORY" in *-dev) export YGG_DEV_MENU=true ;; esac
+          ./gradlew assembleRelease --console=plain
+
+      - name: Verify the signature
+        run: |
+          apk=app/build/outputs/apk/release/app-release.apk
+          apksigner=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)/apksigner
+          "$apksigner" verify --verbose "$apk"
+          if "$apksigner" verify --print-certs "$apk" | grep -qi "Android Debug"; then
+            echo "::error::The release APK is signed with the debug key."
+            exit 1
+          fi
+          version=$(sed -n 's/.*versionName = "\(.*\)".*/\1/p' app/build.gradle.kts | head -1)
+          cp "$apk" "yggdrasil-$version.apk"
+          sha256sum "yggdrasil-$version.apk" > "yggdrasil-$version.apk.sha256"
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+
+      - name: Remove the keystore
+        if: always()
+        run: rm -f "$RUNNER_TEMP/release.keystore"
+
+      - name: Keep the APK as an artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: yggdrasil-release-apk
+          path: |
+            yggdrasil-${{ env.VERSION }}.apk
+            yggdrasil-${{ env.VERSION }}.apk.sha256
+          if-no-files-found: error
+
+      - name: Publish the GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # The private development repository keeps its builds as pre-releases. The public release repository publishes normal
+          # releases, which is what the app's update check reads (GitHub's "latest release" skips pre-releases).
+          pre=""
+          case "$GITHUB_REPOSITORY" in *-dev) pre="--prerelease" ;; esac
+          gh release create "$GITHUB_REF_NAME" \
+            "yggdrasil-$VERSION.apk" "yggdrasil-$VERSION.apk.sha256" \
+            --title "Yggdrasil $VERSION" \
+            --notes "Install the APK on your AYN Thor, check it against the .sha256 file if you like, then choose Yggdrasil as the home app. A walkthrough is in docs/USER_GUIDE.md." \
+            $pre

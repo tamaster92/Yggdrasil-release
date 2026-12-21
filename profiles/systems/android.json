@@ -1,0 +1,16 @@
+{
+  "id": "android",
+  "screenscraperId": 0,
+  "name": "Android Games",
+  "maker": "Google",
+  "year": 2008,
+  "extensions": [],
+  "folderAliases": [
+    "android games",
+    "androidgames"
+  ],
+  "defaultEmulator": "",
+  "tileBg": "#1D3A2A",
+  "tileFg": "#8AE0A8",
+  "iconPath": "M16 26h32v18a4 4 0 0 1 -4 4h-24a4 4 0 0 1 -4 -4zM20 26a12 10 0 0 1 24 0M26 16l-3 -5M38 16l3 -5M26 20h0M38 20h0"
+}

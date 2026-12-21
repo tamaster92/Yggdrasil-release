@@ -1,0 +1,22 @@
+# Cherry Native Standard (Nintendo Switch 2 games, and Switch 1 games, from your own dumps): github.com/skoghostz/cherry-native, GPL-3.0. A fork of
+# Banana Native and Peanuts Native joined into one app; like them it is not an emulator, the game's own ARM64 code runs on the phone's CPU. The Standard
+# build is for Snapdragon (Adreno) devices on Android 13 or newer, and the release is about 551 MB. It needs your own .nup dump, All files access and a Build
+# per game inside the app. Read from the release APK (1.2.0-352): the application id is dev.nxnative.android.evolved, not the dev.bananative.android its
+# source names, and the exported alias dev.nxnative.android.evolved.Launch takes the file's path in a "game" extra (its FRONTENDS.md, copied from Banana
+# Native, calls that the most reliable form). The release is signed with Android's debug key. It also keeps the dev.peanuts.launch.LaunchActivity alias,
+# which Peanuts Native uses; it is not used here. Booted a game on the Thor from Yggdrasil.
+id: cherry-native
+name: Cherry Native
+package: dev.nxnative.android.evolved
+systems: [switch2]
+extensions: [nup]
+source:
+  url: https://github.com/skoghostz/cherry-native/releases/download/cherry-v1.2.0-352/CherryNative-1.2.0-352-standard-android13.apk
+  sizeMb: 551
+  github: skoghostz/cherry-native
+  asset: CherryNative-.*-standard-android13\.apk
+launch:
+  activity: dev.nxnative.android.evolved.Launch
+  data: none
+extras:
+  game: "{path}"

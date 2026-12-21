@@ -1,0 +1,20 @@
+# NetherSX2-Turnip (PS2), a patched NetherSX2 (the closed-source AetherSX2 successor) with built-in Adreno Turnip graphics drivers and Vulkan by
+# default: github.com/nckstwrt/NetherSX2-Turnip. Qualcomm Adreno devices only. It installs as its own app, xyz.aethersx2.tturnip, next to ARMSX2
+# and any other PS2 emulator. Read from the release APK: EmulationActivity is exported without an intent filter, and the app reads a "bootPath"
+# extra (the same one frontends such as ES-DE use with AetherSX2), sent here as the plain file path. The app targets Android 6, so it reads the
+# SD card with its normal storage permission. Booted a game on the Thor from Yggdrasil.
+id: nethersx2-turnip
+name: NetherSX2 Turnip
+package: xyz.aethersx2.tturnip
+systems: [ps2]
+source:
+  url: https://github.com/nckstwrt/NetherSX2-Turnip/releases/download/v0.7/NetherSX2-v2.2n-4248-Turnip-v0.7.apk
+  sizeMb: 105
+  github: nckstwrt/NetherSX2-Turnip
+  asset: NetherSX2-v2\.2n-4248-Turnip-.*\.apk
+launch:
+  activity: xyz.aethersx2.android.EmulationActivity
+  action: android.intent.action.MAIN
+  data: none
+extras:
+  bootPath: "{path}"

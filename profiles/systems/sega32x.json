@@ -1,0 +1,22 @@
+{
+  "id": "sega32x",
+  "screenscraperId": 19,
+  "name": "Sega 32X",
+  "maker": "Sega",
+  "year": 1994,
+  "extensions": [
+    "32x",
+    "zip"
+  ],
+  "folderAliases": [
+    "sega32x",
+    "32x",
+    "sega 32x",
+    "megadrive32x",
+    "genesis32x"
+  ],
+  "defaultEmulator": "retroarch",
+  "tileBg": "#2A1A3A",
+  "tileFg": "#D59BFF",
+  "iconPath": "M8 40h48v10h-48zM14 40v-12h36v12M22 28v-8h20v8M20 46h8M36 46h8"
+}

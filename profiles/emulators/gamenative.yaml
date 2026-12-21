@@ -1,0 +1,25 @@
+# GameNative (Windows and Steam, Epic, GOG and Amazon games on Android through Winlator): github.com/utkarshdalal/GameNative, releases of about 550 MB.
+# The app opens gamenative://run?appid=<number>&gamesource=<STORE> (IntentLaunchManager in its source). Its Frontend sync (Settings) writes one file per
+# installed game into a folder you choose, named after the game: .steam, .epic, .gog, .amazon, or .pcgame for a game added from a folder, each holding
+# only the number the link needs. Those files share their extensions with DroidDeck; the system's chosen emulator decides which one opens them.
+id: gamenative
+name: GameNative
+package: app.gamenative
+systems: [pc]
+extensions: [steam, epic, gog, amazon, pcgame]
+source:
+  url: https://github.com/utkarshdalal/GameNative/releases/download/v1.4.2/gamenative-v1.4.2.apk
+  sizeMb: 549
+  github: utkarshdalal/GameNative
+  asset: gamenative-v[0-9.]+\.apk
+launch:
+  activity: app.gamenative.MainActivity
+  action: android.intent.action.VIEW
+  data: link
+  uri: "gamenative://run?appid={gameid}&gamesource={source}"
+sources:
+  steam: STEAM
+  epic: EPIC
+  gog: GOG
+  amazon: AMAZON
+  pcgame: CUSTOM_GAME

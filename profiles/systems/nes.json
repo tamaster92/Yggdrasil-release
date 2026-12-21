@@ -1,0 +1,23 @@
+{
+  "id": "nes",
+  "screenscraperId": 3,
+  "name": "NES",
+  "maker": "Nintendo",
+  "year": 1983,
+  "extensions": [
+    "nes",
+    "unf",
+    "unif"
+  ],
+  "folderAliases": [
+    "nes",
+    "nintendo",
+    "famicom",
+    "nintendo entertainment system",
+    "fc"
+  ],
+  "defaultEmulator": "retroarch",
+  "tileBg": "#4A2228",
+  "tileFg": "#FF9AA2",
+  "iconPath": "M8 20h48a4 4 0 0 1 4 4v16a4 4 0 0 1 -4 4h-48a4 4 0 0 1 -4 -4v-16a4 4 0 0 1 4 -4zM14 32h12M20 26v12M31 34h6M40 34h6M42 30a3 3 0 1 0 6 0a3 3 0 1 0 -6 0zM50 30a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z"
+}

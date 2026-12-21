@@ -1,0 +1,14 @@
+# M64Plus FZ (Nintendo 64), the Play Store build of Mupen64Plus AE: github.com/mupen64plus-ae/mupen64plus-ae, GPL-3.0. Installed from the Play
+# Store, so there is no download address here. Its SplashActivity is exported and takes a VIEW intent for .n64, .v64, .z64 and zipped games, as when
+# a file manager opens one, and passes it on to its game list. The game goes as a granted content link. Not yet launched on the Thor.
+id: m64plus-fz
+name: M64Plus FZ
+package: org.mupen64plusae.v3.fzurita
+verified: false
+systems: [n64]
+source:
+  store: play
+launch:
+  activity: paulscode.android.mupen64plusae.SplashActivity
+  action: android.intent.action.VIEW
+  data: content

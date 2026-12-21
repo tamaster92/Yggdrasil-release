@@ -1,0 +1,22 @@
+# Banana Native (Nintendo Switch 2 games, and some Switch 1 games, from your own dumps): git.eden-emu.dev/Wick3dPhant0m/BananaNative, an Android port of nxnative. Not an emulator: the
+# game's own ARM64 code runs on the phone's CPU while the app supplies the system services it calls and translates the graphics to Vulkan.
+# It needs your own game dump as a .nup file (a single-file game package), All files access, and a Prepare step per game inside the app.
+# FRONTENDS.md documents the launch: the exported alias dev.bananative.app.Launch, with the file's plain path in a "game" string extra, which it
+# calls the most reliable form. The app id is read from its build file; the 0.4.0 preview is the maintained build, signed with the new team's key,
+# about 88 MB. It sits next to Asterwake, which stays the Switch 2 default. Only added to Switch 2 here; it also plays some Switch 1 games. Booted a game on the Thor from Yggdrasil.
+id: banana-native
+name: Banana Native
+package: dev.bananative.app
+systems: [switch2]
+extensions: [nup]
+source:
+  url: https://git.eden-emu.dev/Wick3dPhant0m/BananaNative/releases/download/r0.4.0-preview/banana-native-0.4.0-preview.apk
+  sizeMb: 84
+  forgejo: git.eden-emu.dev/Wick3dPhant0m/BananaNative
+  asset: banana-native-.*\.apk
+  pre: true
+launch:
+  activity: dev.bananative.app.Launch
+  data: none
+extras:
+  game: "{path}"

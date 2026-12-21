@@ -1,0 +1,23 @@
+{
+  "id": "atari2600",
+  "screenscraperId": 26,
+  "name": "Atari 2600",
+  "maker": "Atari",
+  "year": 1977,
+  "extensions": [
+    "a26",
+    "bin",
+    "zip"
+  ],
+  "folderAliases": [
+    "atari 2600",
+    "atari2600",
+    "atari",
+    "2600",
+    "vcs"
+  ],
+  "defaultEmulator": "retroarch",
+  "tileBg": "#4A2A1A",
+  "tileFg": "#F0A868",
+  "iconPath": "M10 24h44v20a4 4 0 0 1 -4 4h-36a4 4 0 0 1 -4 -4zM14 24l4 -8h28l4 8M18 32h28M18 38h28"
+}

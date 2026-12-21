@@ -1,0 +1,21 @@
+{
+  "id": "virtualboy",
+  "screenscraperId": 11,
+  "name": "Virtual Boy",
+  "maker": "Nintendo",
+  "year": 1995,
+  "extensions": [
+    "vb",
+    "vboy",
+    "zip"
+  ],
+  "folderAliases": [
+    "virtual boy",
+    "virtualboy",
+    "vb"
+  ],
+  "defaultEmulator": "retroarch",
+  "tileBg": "#3A0A0A",
+  "tileFg": "#FF5A4A",
+  "iconPath": "M6 18h52v18a6 6 0 0 1 -6 6h-12l-4 -6h-12l-4 6h-12a6 6 0 0 1 -6 -6zM16 26h12v6h-12zM36 26h12v6h-12zM22 42v12M42 42v12M16 54h32"
+}

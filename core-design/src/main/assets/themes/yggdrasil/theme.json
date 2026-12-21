@@ -1,0 +1,26 @@
+{
+  "name": "Yggdrasil",
+  "author": "Yggdrasil",
+  "version": 1,
+  "colors": {
+    "ground": "#0B0C10",
+    "surface": "#14161C",
+    "surfaceRaised": "#171920",
+    "text": "#F2F4F8",
+    "textMuted": "#A9ADB8",
+    "textSoft": "#D5D8E0",
+    "accent": "#E8B65C",
+    "danger": "#E5484D",
+    "surfaceHigh": "#262932",
+    "track": "#3A3D48"
+  },
+  "shape": {
+    "cornerRadius": 14,
+    "focusRingWidth": 3
+  },
+  "motion": {
+    "focusMillis": 200,
+    "heroCrossfadeMillis": 300,
+    "focusScale": 1.08
+  }
+}

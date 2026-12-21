@@ -1,0 +1,12 @@
+# Dolphin (GameCube and Wii, the same app). Verified on the Thor for GameCube: the AutoStartFile extra boots the game; Wii games open the same way.
+id: dolphin
+name: Dolphin
+package: org.dolphinemu.dolphinemu
+systems: [gamecube, wii]
+source:
+  store: play
+launch:
+  activity: org.dolphinemu.dolphinemu.ui.main.MainActivity
+  action: android.intent.action.VIEW
+extras:
+  AutoStartFile: "{path}"

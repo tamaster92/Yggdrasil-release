@@ -1,0 +1,28 @@
+{
+  "id": "amiga",
+  "screenscraperId": 64,
+  "name": "Commodore Amiga",
+  "maker": "Commodore",
+  "year": 1985,
+  "extensions": [
+    "adf",
+    "adz",
+    "dms",
+    "ipf",
+    "hdf",
+    "hdz",
+    "lha",
+    "uae",
+    "m3u",
+    "zip"
+  ],
+  "folderAliases": [
+    "amiga",
+    "commodore amiga",
+    "commodoreamiga"
+  ],
+  "defaultEmulator": "retroarch",
+  "tileBg": "#2A1A2E",
+  "tileFg": "#E48FD0",
+  "iconPath": "M14 6h30l8 8v44h-38zM20 6v16h22v-16M22 36h20v22h-20z"
+}

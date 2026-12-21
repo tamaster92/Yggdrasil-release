@@ -1,0 +1,22 @@
+{
+  "id": "dreamcast",
+  "screenscraperId": 23,
+  "name": "Dreamcast",
+  "maker": "Sega",
+  "year": 1998,
+  "extensions": [
+    "chd",
+    "gdi",
+    "cdi",
+    "cue"
+  ],
+  "folderAliases": [
+    "dreamcast",
+    "sega dreamcast",
+    "dc"
+  ],
+  "defaultEmulator": "flycast",
+  "tileBg": "#5A2E12",
+  "tileFg": "#FF9A4D",
+  "iconPath": "M32 12a20 20 0 1 0 20 20a13 13 0 1 0 -13 -13a6 6 0 1 0 6 6"
+}

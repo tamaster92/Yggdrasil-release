@@ -1,0 +1,20 @@
+# X360 Mobile (Xbox 360), the experimental closed-source Xenia-based port: github.com/Ashnar2602/X360-Mobile---OFFICIAL (distribution repo, signed
+# releases only, no source). Needs Android 11, arm64 and Vulkan. Read from the release APK (v0.6.7, package emu.x360mobile.com): FrontendLaunchActivity
+# is the exported front-end entry (its launcher aliases point at it, and it has no intent filter) and the app has a "rom_path" string it reads
+# for a game, sent here as the plain file path. Booted a game on the Thor from Yggdrasil.
+# The first launch runs its own setup wizard, and a game folder has to be added inside the app. Installs next to Xendroid+ (xendroid.compose.fork).
+id: x360-mobile
+name: X360 Mobile
+package: emu.x360mobile.com
+systems: [x360]
+source:
+  url: https://github.com/Ashnar2602/X360-Mobile---OFFICIAL/releases/download/v0.6.7%2Bf394f5d94.11916/x360-mobile-0.6.7%2Bf394f5d94.11916.apk
+  sizeMb: 51
+  github: Ashnar2602/X360-Mobile---OFFICIAL
+  asset: x360-mobile-.*\.apk
+launch:
+  activity: jp.xenia.emulator.FrontendLaunchActivity
+  action: android.intent.action.MAIN
+  data: none
+extras:
+  rom_path: "{path}"

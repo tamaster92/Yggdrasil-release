@@ -1,0 +1,21 @@
+{
+  "id": "xbox",
+  "screenscraperId": 32,
+  "name": "Xbox",
+  "maker": "Microsoft",
+  "year": 2001,
+  "extensions": [
+    "iso",
+    "xiso"
+  ],
+  "folderAliases": [
+    "xbox",
+    "microsoft xbox",
+    "original xbox",
+    "xbox 1"
+  ],
+  "defaultEmulator": "hakux",
+  "tileBg": "#1F3B22",
+  "tileFg": "#8EE08A",
+  "iconPath": "M20 18a20 20 0 0 1 24 0M20 46a20 20 0 0 0 24 0M22 22l20 20M42 22l-20 20"
+}

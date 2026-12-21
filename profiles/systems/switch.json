@@ -1,0 +1,24 @@
+{
+  "id": "switch",
+  "screenscraperId": 225,
+  "name": "Nintendo Switch",
+  "maker": "Nintendo",
+  "year": 2017,
+  "extensions": [
+    "nutshell",
+    "nsp",
+    "xci"
+  ],
+  "titleIds": true,
+  "folderAliases": [
+    "switch",
+    "nintendoswitch",
+    "nintendo switch",
+    "nsw",
+    "ns"
+  ],
+  "defaultEmulator": "peanuts",
+  "tileBg": "#3A1420",
+  "tileFg": "#FF6B81",
+  "iconPath": "M18 10h10v44h-10a8 8 0 0 1 -8 -8v-28a8 8 0 0 1 8 -8zM36 10h10a8 8 0 0 1 8 8v28a8 8 0 0 1 -8 8h-10zM22 20a4 4 0 1 0 0.01 0zM42 44a4 4 0 1 0 0.01 0z"
+}

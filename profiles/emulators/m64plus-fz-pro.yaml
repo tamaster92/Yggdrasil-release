@@ -1,0 +1,14 @@
+# M64Plus FZ Pro (Nintendo 64), the paid Play Store build of Mupen64Plus AE: github.com/mupen64plus-ae/mupen64plus-ae, GPL-3.0. It is its own
+# app (org.mupen64plusae.v3.fzurita.pro), so it sits next to the free M64Plus FZ and either can be installed. Installed from the Play Store, so
+# there is no download address here. The launch is the free build's: its SplashActivity takes a VIEW intent for a game file and starts it. Opening
+# a game by a plain file path started Super Mario 64 on the Thor straight into the game; it also boots a game from Yggdrasil's own launch.
+id: m64plus-fz-pro
+name: M64Plus FZ Pro
+package: org.mupen64plusae.v3.fzurita.pro
+systems: [n64]
+source:
+  store: play
+launch:
+  activity: paulscode.android.mupen64plusae.SplashActivity
+  action: android.intent.action.VIEW
+  data: content

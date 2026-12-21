@@ -1,0 +1,21 @@
+{
+  "id": "gba",
+  "screenscraperId": 12,
+  "name": "Game Boy Advance",
+  "maker": "Nintendo",
+  "year": 2001,
+  "extensions": [
+    "gba",
+    "agb"
+  ],
+  "folderAliases": [
+    "gba",
+    "gameboyadvance",
+    "game boy advance",
+    "nintendo game boy advance"
+  ],
+  "defaultEmulator": "retroarch",
+  "tileBg": "#2F2A5C",
+  "tileFg": "#B7ADFF",
+  "iconPath": "M10 18h44a6 6 0 0 1 6 6v16a6 6 0 0 1 -6 6h-44a6 6 0 0 1 -6 -6v-16a6 6 0 0 1 6 -6zM22 22h20a1 1 0 0 1 1 1v18a1 1 0 0 1 -1 1h-20a1 1 0 0 1 -1 -1v-18a1 1 0 0 1 1 -1zM9 30h8M13 26v8M47 33a2 2 0 1 0 4 0a2 2 0 1 0 -4 0zM52 28a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z"
+}

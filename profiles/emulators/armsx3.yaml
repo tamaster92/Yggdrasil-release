@@ -1,0 +1,19 @@
+# ARMSX3 (PS3), an Android port of RPCS3: github.com/ARMSX2/ARMSX3, GPL-2.0. Releases are about 84 MB, one per Android level (a13 = Android 13).
+# It shares ARMSX2's game activity (com.armsx2.Main). A content:// link fails for PS3 (BOOT_FAILED InvalidFileOrFolder: RPCS3 needs a real
+# path), so the game goes in the "path" string extra, which the app turns into a plain path, as its own library does.
+# It needs the PS3 firmware installed inside the app, which is not included.
+id: armsx3
+name: ARMSX3
+package: com.armsx3
+systems: [ps3]
+source:
+  url: https://github.com/ARMSX2/ARMSX3/releases/download/1.9.4/ARMSX3-1.9.4-a13-armv8.2-sdk33.apk
+  sizeMb: 84
+  github: ARMSX2/ARMSX3
+  asset: ARMSX3-.*-a13-armv8\.2-sdk33\.apk
+launch:
+  activity: com.armsx2.Main
+  action: android.intent.action.VIEW
+  data: none
+extras:
+  path: "{path}"

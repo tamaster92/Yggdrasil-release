@@ -1,0 +1,22 @@
+{
+  "id": "n64",
+  "screenscraperId": 14,
+  "name": "Nintendo 64",
+  "maker": "Nintendo",
+  "year": 1996,
+  "extensions": [
+    "z64",
+    "n64",
+    "v64",
+    "ndd"
+  ],
+  "folderAliases": [
+    "n64",
+    "nintendo64",
+    "nintendo 64"
+  ],
+  "defaultEmulator": "joey64",
+  "tileBg": "#1F4A33",
+  "tileFg": "#8FE0B0",
+  "iconPath": "M8 44L14 26Q16 22 21 22H43Q48 22 50 26L56 44Q56 48 52 48H44L38 38H26L20 48H12Q8 48 8 44Z"
+}

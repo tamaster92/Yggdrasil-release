@@ -1,0 +1,19 @@
+# SeedlessDS (Nintendo DS), SapphireRhodonite's controller-first DS emulator with single- and dual-screen layouts, built on a lighter
+# core that favours speed over accuracy: github.com/SapphireRhodonite/SeedlessDS, GPL-3.0. Releases are about 17 MB. The README documents the
+# launch: the LaunchGame activity alias (an exported alias of its emulator screen) takes the game as a "rom_path" string extra with the plain
+# file path. The ROM folder has to be added to the SeedlessDS library first, and a path is only accepted inside a folder it can read. Booted a
+# game on the Thor from Yggdrasil. Same author as WatermelonDS, but its own app (com.seedlessds.app), so the two sit side by side.
+id: seedlessds
+name: SeedlessDS
+package: com.seedlessds.app
+systems: [nds]
+source:
+  url: https://github.com/SapphireRhodonite/SeedlessDS/releases/download/1.0.4/SeedlessDS-1.0.4-release.apk
+  sizeMb: 17
+  github: SapphireRhodonite/SeedlessDS
+  asset: SeedlessDS-.*-release\.apk
+launch:
+  activity: com.seedlessds.app.LaunchGame
+  data: none
+extras:
+  rom_path: "{path}"

@@ -1,0 +1,14 @@
+# ARMSX2 (PS2). Verified on the Thor: a granted content URI boots the game. A file URI only opens its library.
+id: armsx2
+name: ARMSX2
+package: com.armsx2
+systems: [ps2]
+source:
+  url: https://github.com/ARMSX2/ARMSX2/releases/download/3.0.4/ARMSX2-3.0.4-a13-armv8.2-sdk33.apk
+  sizeMb: 72
+  github: ARMSX2/ARMSX2
+  asset: ARMSX2-.*-a13-armv8\.2-sdk33\.apk
+launch:
+  activity: com.armsx2.Main
+  action: android.intent.action.VIEW
+  data: content

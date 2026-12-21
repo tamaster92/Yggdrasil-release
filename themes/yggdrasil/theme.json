@@ -1,0 +1,19 @@
+{
+  "id": "yggdrasil",
+  "name": "Yggdrasil",
+  "dark": true,
+  "colors": {
+    "ground": "#0B0C10",
+    "surface": "#14161C",
+    "surfaceRaised": "#171920",
+    "text": "#F2F4F8",
+    "textMuted": "#A9ADB8",
+    "accent": "#E8B65C",
+    "accentOnLight": "#7A5410",
+    "danger": "#E5484D"
+  },
+  "fonts": { "title": "Bebas Neue", "ui": "Inter" },
+  "shape": { "cornerRadiusDp": 14 },
+  "focus": { "scale": 1.08, "ringWidthDp": 3 },
+  "motion": { "focusMs": 200, "heroCrossfadeMs": 300 }
+}

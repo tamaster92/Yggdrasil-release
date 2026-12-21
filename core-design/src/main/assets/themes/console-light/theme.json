@@ -1,0 +1,26 @@
+{
+  "name": "Console Light",
+  "author": "Yggdrasil",
+  "version": 1,
+  "colors": {
+    "ground": "#EFF1F5",
+    "surface": "#FFFFFF",
+    "surfaceRaised": "#E4E7EE",
+    "text": "#14161C",
+    "textMuted": "#5A5F6E",
+    "textSoft": "#30333D",
+    "accent": "#E8B65C",
+    "danger": "#E5484D",
+    "surfaceHigh": "#D6DAE3",
+    "track": "#C3C8D4"
+  },
+  "shape": {
+    "cornerRadius": 14,
+    "focusRingWidth": 3
+  },
+  "motion": {
+    "focusMillis": 200,
+    "heroCrossfadeMillis": 300,
+    "focusScale": 1.08
+  }
+}

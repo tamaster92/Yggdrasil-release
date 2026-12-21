@@ -1,0 +1,21 @@
+{
+  "id": "atari7800",
+  "screenscraperId": 41,
+  "name": "Atari 7800",
+  "maker": "Atari",
+  "year": 1986,
+  "extensions": [
+    "a78",
+    "bin",
+    "zip"
+  ],
+  "folderAliases": [
+    "atari 7800",
+    "atari7800",
+    "7800"
+  ],
+  "defaultEmulator": "retroarch",
+  "tileBg": "#3A2A1A",
+  "tileFg": "#E8B070",
+  "iconPath": "M8 26h48v18a4 4 0 0 1 -4 4h-40a4 4 0 0 1 -4 -4zM12 26l4 -8h32l4 8M16 33h32M16 39h32M22 22h20"
+}

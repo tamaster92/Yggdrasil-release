@@ -1,0 +1,21 @@
+{
+  "id": "gamegear",
+  "screenscraperId": 21,
+  "name": "Game Gear",
+  "maker": "Sega",
+  "year": 1990,
+  "extensions": [
+    "gg",
+    "zip"
+  ],
+  "folderAliases": [
+    "gamegear",
+    "game gear",
+    "sega game gear",
+    "gg"
+  ],
+  "defaultEmulator": "retroarch",
+  "tileBg": "#1A2A3A",
+  "tileFg": "#7AC8FF",
+  "iconPath": "M6 14h52a4 4 0 0 1 4 4v28a4 4 0 0 1 -4 4h-52a4 4 0 0 1 -4 -4v-28a4 4 0 0 1 4 -4zM20 20h24v20h-24zM9 28h6M12 25v6M49 26a2 2 0 1 0 4 0a2 2 0 1 0 -4 0zM53 33a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z"
+}

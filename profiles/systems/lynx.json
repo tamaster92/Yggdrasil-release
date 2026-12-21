@@ -1,0 +1,21 @@
+{
+  "id": "lynx",
+  "screenscraperId": 28,
+  "name": "Atari Lynx",
+  "maker": "Atari",
+  "year": 1989,
+  "extensions": [
+    "lnx",
+    "lyx",
+    "zip"
+  ],
+  "folderAliases": [
+    "atari lynx",
+    "atarilynx",
+    "lynx"
+  ],
+  "defaultEmulator": "retroarch",
+  "tileBg": "#3A1A1A",
+  "tileFg": "#E89070",
+  "iconPath": "M6 22h52a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-52a4 4 0 0 1 -4 -4v-14a4 4 0 0 1 4 -4zM14 28h36v10h-36zM8 31v6M56 31v6"
+}

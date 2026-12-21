@@ -1,0 +1,23 @@
+{
+  "id": "neogeo",
+  "screenscraperId": 142,
+  "name": "Neo Geo",
+  "maker": "SNK",
+  "year": 1990,
+  "extensions": [
+    "zip",
+    "7z"
+  ],
+  "folderAliases": [
+    "neo geo",
+    "neogeo",
+    "neogeoaes",
+    "neogeomvs",
+    "aes",
+    "mvs"
+  ],
+  "defaultEmulator": "retroarch",
+  "tileBg": "#2A1A0A",
+  "tileFg": "#FFC040",
+  "iconPath": "M6 20h52v22a4 4 0 0 1 -4 4h-44a4 4 0 0 1 -4 -4zM12 26h12v10h-12zM30 30h22M30 36h22M16 50h32"
+}

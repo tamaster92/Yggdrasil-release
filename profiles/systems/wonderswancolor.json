@@ -1,0 +1,21 @@
+{
+  "id": "wonderswancolor",
+  "screenscraperId": 46,
+  "name": "WonderSwan Color",
+  "maker": "Bandai",
+  "year": 2000,
+  "extensions": [
+    "wsc",
+    "zip"
+  ],
+  "folderAliases": [
+    "wonderswancolor",
+    "wsc",
+    "wonder swan color",
+    "wonderswan color"
+  ],
+  "defaultEmulator": "retroarch",
+  "tileBg": "#2A1A2A",
+  "tileFg": "#FFA0E8",
+  "iconPath": "M20 6h24a4 4 0 0 1 4 4v44a4 4 0 0 1 -4 4h-24a4 4 0 0 1 -4 -4v-44a4 4 0 0 1 4 -4zM22 12h20v18h-20zM26 40h4M28 38v4M38 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0zM25 17h6v8h-6z"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "snes",
+  "screenscraperId": 4,
+  "name": "SNES",
+  "maker": "Nintendo",
+  "year": 1990,
+  "extensions": [
+    "sfc",
+    "smc",
+    "fig",
+    "swc",
+    "zip",
+    "7z"
+  ],
+  "folderAliases": [
+    "snes",
+    "super nintendo",
+    "super famicom",
+    "sfc",
+    "super nes"
+  ],
+  "defaultEmulator": "retroarch",
+  "tileBg": "#34343D",
+  "tileFg": "#D3D3DE",
+  "iconPath": "M18 21h28a12 12 0 0 1 12 12v0a12 12 0 0 1 -12 12h-28a12 12 0 0 1 -12 -12v0a12 12 0 0 1 12 -12zM17 27l0 12M11 33l12 0M40 36a3 3 0 1 0 6 0a3 3 0 1 0 -6 0zM47 30a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z"
+}

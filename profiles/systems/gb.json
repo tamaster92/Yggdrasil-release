@@ -1,0 +1,21 @@
+{
+  "id": "gb",
+  "screenscraperId": 9,
+  "name": "Game Boy",
+  "maker": "Nintendo",
+  "year": 1989,
+  "extensions": [
+    "gb"
+  ],
+  "folderAliases": [
+    "gb",
+    "gameboy",
+    "game boy",
+    "nintendo game boy",
+    "dmg"
+  ],
+  "defaultEmulator": "retroarch",
+  "tileBg": "#2B3A24",
+  "tileFg": "#A8C77A",
+  "iconPath": "M16 6h32a4 4 0 0 1 4 4v38a8 8 0 0 1 -8 8h-24a8 8 0 0 1 -8 -8v-38a4 4 0 0 1 4 -4zM20 12v22h24v-22zM22 44h8M26 40v8M38 44a2 2 0 1 0 4 0a2 2 0 1 0 -4 0zM44 41a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z"
+}

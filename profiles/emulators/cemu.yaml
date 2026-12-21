@@ -1,0 +1,16 @@
+# Cemu (Wii U) for Android: SapphireRhodonite's dual-screen fork (github.com/SapphireRhodonite/Cemu, releases Cemu.DualScreen.*, about 33 MB).
+# SSimco's upstream Cemu uses the same app id (info.cemu.cemu) with different signing keys, so only one can be installed.
+# EmulationActivity is exported and takes the game as VIEW data, a granted content:// link. It also reads a LaunchPath string extra.
+id: cemu
+name: Cemu
+package: info.cemu.cemu
+systems: [wiiu]
+source:
+  url: https://github.com/SapphireRhodonite/Cemu/releases/download/0.5.2/Cemu.DualScreen.0.5.2.apk
+  sizeMb: 33
+  github: SapphireRhodonite/Cemu
+  asset: Cemu\.DualScreen\..*\.apk
+launch:
+  activity: info.cemu.cemu.emulation.EmulationActivity
+  action: android.intent.action.VIEW
+  data: content

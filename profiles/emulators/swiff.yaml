@@ -1,0 +1,20 @@
+# Swiff (web games: Flash, HTML5, Java, Scratch, Shockwave and more), github.com/NaviVani-dev/Swiff, no license stated. Not an emulator you point at
+# a file: it downloads games from the Flashpoint Archive and Newgrounds into its own library. Releases are about 164 MB (arm64).
+# Read from the release APK (v1.5.0, package io.navivani.swiff): Swiff's "frontend sync" writes a small ".swiffid" file per game into a folder
+# you choose for each kind of content, and its exported MainActivity opens a VIEW of such a file (type application/x-swiffid, or a content link
+# ending .swiffid). Yggdrasil lists the .swiffid files in the Web system's folder and hands one back as a content link. Set up in Swiff:
+# Settings > Frontend sync, one folder per kind (for example ROMs/web/flash). Booted a game on the Thor from Yggdrasil.
+id: swiff
+name: Swiff
+package: io.navivani.swiff
+systems: [web]
+extensions: [swiffid]
+source:
+  url: https://github.com/NaviVani-dev/Swiff/releases/download/v1.5.0/swiff-release-1-5-0-arm64.apk
+  sizeMb: 164
+  github: NaviVani-dev/Swiff
+  asset: swiff-release-.*-arm64\.apk
+launch:
+  activity: io.navivani.swiff.MainActivity
+  action: android.intent.action.VIEW
+  data: content

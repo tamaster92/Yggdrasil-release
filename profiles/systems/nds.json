@@ -1,0 +1,23 @@
+{
+  "id": "nds",
+  "screenscraperId": 15,
+  "name": "Nintendo DS",
+  "dualScreen": true,
+  "maker": "Nintendo",
+  "year": 2004,
+  "extensions": [
+    "nds",
+    "dsi",
+    "srl"
+  ],
+  "folderAliases": [
+    "nds",
+    "ds",
+    "nintendods",
+    "nintendo ds"
+  ],
+  "defaultEmulator": "watermelonds",
+  "tileBg": "#2C3A52",
+  "tileFg": "#A9C2F0",
+  "iconPath": "M16 6h32a4 4 0 0 1 4 4v18a4 4 0 0 1 -4 4h-32a4 4 0 0 1 -4 -4v-18a4 4 0 0 1 4 -4zM19 10h26a1 1 0 0 1 1 1v16a1 1 0 0 1 -1 1h-26a1 1 0 0 1 -1 -1v-16a1 1 0 0 1 1 -1zM16 34h32a4 4 0 0 1 4 4v16a4 4 0 0 1 -4 4h-32a4 4 0 0 1 -4 -4v-16a4 4 0 0 1 4 -4zM19 38h26a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-26a1 1 0 0 1 -1 -1v-14a1 1 0 0 1 1 -1z"
+}

@@ -1,0 +1,19 @@
+# Citra MMJ (Nintendo 3DS), weihuoya's Android Citra: github.com/weihuoya/citra, GPL-2.0. Each release has four files: plain, Antutu, StorageAccess
+# and both. The StorageAccess one is used here because the game goes in as a plain path (GamePath extra) and the plain build may not be allowed to
+# read it; it booted a game on the Thor from Yggdrasil. The package name org.citra.emu is read from the project's build file.
+# EmulationActivity takes the game from the GamePath string extra and works out the game id and title itself when GameId is missing.
+id: citra-mmj
+name: Citra MMJ
+package: org.citra.emu
+systems: [3ds]
+source:
+  url: https://github.com/weihuoya/citra/releases/download/20251112/Citra_MMJ_20251112_StorageAccess.apk
+  sizeMb: 12
+  github: weihuoya/citra
+  asset: Citra_MMJ_.*_StorageAccess\.apk
+launch:
+  activity: org.citra.emu.ui.EmulationActivity
+  action: android.intent.action.VIEW
+  data: none
+extras:
+  GamePath: "{path}"

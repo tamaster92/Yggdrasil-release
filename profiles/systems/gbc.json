@@ -1,0 +1,22 @@
+{
+  "id": "gbc",
+  "screenscraperId": 10,
+  "name": "Game Boy Color",
+  "maker": "Nintendo",
+  "year": 1998,
+  "extensions": [
+    "gbc",
+    "gb"
+  ],
+  "folderAliases": [
+    "gbc",
+    "gameboycolor",
+    "game boy color",
+    "gameboy color",
+    "nintendo game boy color"
+  ],
+  "defaultEmulator": "retroarch",
+  "tileBg": "#3B2A5A",
+  "tileFg": "#C9A8FF",
+  "iconPath": "M16 6h32a4 4 0 0 1 4 4v38a8 8 0 0 1 -8 8h-24a8 8 0 0 1 -8 -8v-38a4 4 0 0 1 4 -4zM20 12v22h24v-22zM22 44h8M26 40v8M38 44a2 2 0 1 0 4 0a2 2 0 1 0 -4 0zM44 41a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z"
+}

@@ -1,0 +1,15 @@
+# Azahar RF (Nintendo 3DS), the rfandango fork of Azahar. Stable release APK from the project's GitHub page, about 47 MB.
+id: azahar-rf
+name: Azahar RF
+package: io.github.rfandango.azahar
+systems: [3ds]
+source:
+  url: https://github.com/rfandango/azahar-rf/releases/download/333d9c782/azahar-rf-333d9c782.apk
+  sizeMb: 47
+  github: rfandango/azahar-rf
+  asset: azahar-rf-.*\.apk
+# EmulationActivity takes the game as the intent data (read through a content link) or as a SelectedGame extra.
+launch:
+  activity: org.citra.citra_emu.activities.EmulationActivity
+  action: android.intent.action.VIEW
+  data: content

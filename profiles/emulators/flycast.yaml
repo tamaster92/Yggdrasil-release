@@ -1,0 +1,15 @@
+# Flycast (Dreamcast). Official release APK from the project's GitHub page, about 36 MB.
+id: flycast
+name: Flycast
+package: com.flycast.emulator
+systems: [dreamcast]
+source:
+  url: https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-2.7.apk
+  sizeMb: 36
+  github: flyinghead/flycast
+  asset: flycast-.*\.apk
+# Flycast takes the game as a plain path in the intent data: it fails on content:// links and on file:// links.
+launch:
+  activity: com.flycast.emulator.MainActivity
+  action: android.intent.action.VIEW
+  data: path

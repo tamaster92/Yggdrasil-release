@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lets the launcher hand a ROM to an emulator as a content URI it may read for that one launch. -->
+<paths>
+    <external-path name="storage" path="." />
+    <!-- An SD card or USB drive is not under external storage, so a game on one needs the root. Only the one file handed over is readable. -->
+    <root-path name="root" path="." />
+    <!-- Themes shared from the editor are written here for one share, then another app reads that single file. -->
+    <cache-path name="themes" path="themes/" />
+</paths>

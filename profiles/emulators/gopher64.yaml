@@ -1,0 +1,16 @@
+# Gopher64 (Nintendo 64), github.com/gopher64/gopher64, GPL-3.0. The Android app is also on the Play Store (io.github.gopher64.gopher64); this
+# profile downloads the release file instead. Its SlintActivity is exported and takes a VIEW intent for .n64, .v64, .z64 and zipped games, as when
+# a file manager opens one, so the game goes as a granted content link. Booted a game on the Thor from Yggdrasil.
+id: gopher64
+name: Gopher64
+package: io.github.gopher64.gopher64
+systems: [n64]
+source:
+  url: https://github.com/gopher64/gopher64/releases/download/v1.2.6/gopher64-android.apk
+  sizeMb: 56
+  github: gopher64/gopher64
+  asset: gopher64-android\.apk
+launch:
+  activity: io.github.gopher64.gopher64.SlintActivity
+  action: android.intent.action.VIEW
+  data: content

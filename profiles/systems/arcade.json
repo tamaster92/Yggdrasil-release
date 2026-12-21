@@ -1,0 +1,27 @@
+{
+  "id": "arcade",
+  "screenscraperId": 75,
+  "name": "Arcade",
+  "maker": "Various",
+  "year": 1978,
+  "extensions": [
+    "zip",
+    "7z",
+    "chd"
+  ],
+  "folderAliases": [
+    "arcade",
+    "mame",
+    "fbneo",
+    "fba",
+    "fbalpha",
+    "cps",
+    "cps1",
+    "cps2",
+    "cps3"
+  ],
+  "defaultEmulator": "retroarch-mame2003plus",
+  "tileBg": "#3A2A1E",
+  "tileFg": "#FFB86B",
+  "iconPath": "M10 38q0 -4 4 -4h36q4 0 4 4v12q0 4 -4 4h-36q-4 0 -4 -4zM24 34V22M18 16a6 6 0 1 0 12 0a6 6 0 1 0 -12 0zM35 44a3 3 0 1 0 6 0a3 3 0 1 0 -6 0zM45 44a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z"
+}

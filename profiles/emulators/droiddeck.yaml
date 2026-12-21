@@ -1,0 +1,17 @@
+# DroidDeck (Windows and Steam games on Android through Proton): github.com/Droid-Deck/DroidDeck, GPL-3.0, releases of about 110 MB.
+# docs/frontend-integration.md in the project describes the launch: an explicit intent to .FrontEndActivity with action VIEW and, as data, the file
+# for the game (a .steam, .epic, .gog, .pcgame ... file that holds only the game's DroidDeck id), which it reads through the URI. The game files
+# come from its Frontend files sync (Games page) into the PC folder. FrontEndActivity does not exist in old builds (0.3.1 only has MainActivity).
+id: droiddeck
+name: DroidDeck
+package: com.droiddeck.launcher
+systems: [pc]
+source:
+  url: https://github.com/Droid-Deck/DroidDeck/releases/download/0.8.0085/DroidDeck-0.8.0085.apk
+  sizeMb: 111
+  github: Droid-Deck/DroidDeck
+  asset: DroidDeck-[0-9.]+\.apk
+launch:
+  activity: com.droiddeck.launcher.FrontEndActivity
+  action: android.intent.action.VIEW
+  data: content

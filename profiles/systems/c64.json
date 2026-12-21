@@ -1,0 +1,31 @@
+{
+  "id": "c64",
+  "screenscraperId": 66,
+  "name": "Commodore 64",
+  "maker": "Commodore",
+  "year": 1982,
+  "extensions": [
+    "d64",
+    "t64",
+    "tap",
+    "prg",
+    "crt",
+    "x64",
+    "d71",
+    "d81",
+    "g64",
+    "nib",
+    "vsf",
+    "zip"
+  ],
+  "folderAliases": [
+    "c64",
+    "commodore 64",
+    "commodore64",
+    "commodore"
+  ],
+  "defaultEmulator": "retroarch",
+  "tileBg": "#1A1F3A",
+  "tileFg": "#9AA8F0",
+  "iconPath": "M6 22h52a4 4 0 0 1 4 4v18a4 4 0 0 1 -4 4h-52a4 4 0 0 1 -4 -4v-18a4 4 0 0 1 4 -4zM10 30h44M10 36h44M16 42h32"
+}

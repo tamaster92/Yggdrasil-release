@@ -1,0 +1,24 @@
+{
+  "id": "gamecube",
+  "screenscraperId": 13,
+  "name": "GameCube",
+  "maker": "Nintendo",
+  "year": 2001,
+  "extensions": [
+    "iso",
+    "gcm",
+    "rvz",
+    "gcz",
+    "ciso"
+  ],
+  "folderAliases": [
+    "gamecube",
+    "gc",
+    "ngc",
+    "nintendo gamecube"
+  ],
+  "defaultEmulator": "dolphin",
+  "tileBg": "#3B2D6B",
+  "tileFg": "#BBA8FF",
+  "iconPath": "M18 17h28a6 6 0 0 1 6 6v24a6 6 0 0 1 -6 6h-28a6 6 0 0 1 -6 -6v-24a6 6 0 0 1 6 -6zM25 17l0 -6M25 11l14 0M39 11l0 6M24 35a8 8 0 1 0 16 0a8 8 0 1 0 -16 0z"
+}

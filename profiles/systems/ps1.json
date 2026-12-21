@@ -1,0 +1,27 @@
+{
+  "id": "ps1",
+  "screenscraperId": 57,
+  "name": "PlayStation",
+  "maker": "Sony",
+  "year": 1994,
+  "extensions": [
+    "m3u",
+    "cue",
+    "chd",
+    "pbp",
+    "iso"
+  ],
+  "folderAliases": [
+    "ps1",
+    "psx",
+    "psone",
+    "ps one",
+    "playstation",
+    "playstation 1",
+    "sony playstation"
+  ],
+  "defaultEmulator": "duckstation",
+  "tileBg": "#2E3342",
+  "tileFg": "#C4CAE0",
+  "iconPath": "M14 38l6 -14h24l6 14zM22 38v8M42 38v8M26 31h12M32 24v-6"
+}

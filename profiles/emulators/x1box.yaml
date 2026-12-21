@@ -1,0 +1,18 @@
+# X1BOX (original Xbox), izzy2lost's fork of xemu for Android, also running the hakuX core: github.com/izzy2lost/xemu (license not stated).
+# Releases are about 15 MB. Read from its source: LauncherActivity is the exported entry and takes the game as VIEW data (a content or file link),
+# like hakuX does; it also looks at path-style extras and at a game folder added inside the app. The first launch runs its own setup wizard,
+# and the xemu core needs your own MCPX ROM, flash and hard disk files set up there (the hakuX core needs none). Booted a game on the Thor from Yggdrasil.
+# The app id com.izzy2lost.x1box differs from hakuX (com.rfandango.haku_x), so the two sit side by side.
+id: x1box
+name: X1BOX
+package: com.izzy2lost.x1box
+systems: [xbox]
+source:
+  url: https://github.com/izzy2lost/xemu/releases/download/1.3.5/X1BOX-1_3_5.apk
+  sizeMb: 15
+  github: izzy2lost/xemu
+  asset: X1BOX-.*\.apk
+launch:
+  activity: com.izzy2lost.x1box.LauncherActivity
+  action: android.intent.action.VIEW
+  data: content

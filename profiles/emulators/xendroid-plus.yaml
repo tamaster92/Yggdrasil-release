@@ -1,0 +1,20 @@
+# Xendroid+ (Xbox 360), a continuation of rfandango's XenDroid. Releases come from github.com/phforner0/Xendroid-Plus, about 52 MB.
+# The release installs as xendroid.compose.fork, next to the original XenDroid (xendroid.compose), which uses the same activity names.
+# EmulatorHostActivity is exported and starts a game from a game_uri string extra holding a file:// link. The link has to be an extra:
+# as intent data, Android refuses a file:// link leaving an app. A game_path or rom_path extra alone does not start a game.
+# The first launch shows its own setup wizard, and games do not start until that is done. After it, Burnout Revenge boots from the Play button.
+id: xendroid-plus
+name: Xendroid+
+package: xendroid.compose.fork
+systems: [x360]
+source:
+  url: https://github.com/phforner0/Xendroid-Plus/releases/download/XenDroid-v261-6e5400e6/XenDroid_Release_6e5400e6.apk
+  sizeMb: 52
+  github: phforner0/Xendroid-Plus
+  asset: XenDroid_Release_.*\.apk
+launch:
+  activity: xendroid.compose.EmulatorHostActivity
+  action: xendroid.intent.action.xendroid
+  data: none
+extras:
+  game_uri: "{fileuri}"

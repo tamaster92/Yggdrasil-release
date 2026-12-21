@@ -1,0 +1,23 @@
+{
+  "id": "ngpc",
+  "screenscraperId": 82,
+  "name": "Neo Geo Pocket Color",
+  "maker": "SNK",
+  "year": 1999,
+  "extensions": [
+    "ngc",
+    "ngpc",
+    "zip"
+  ],
+  "folderAliases": [
+    "ngpc",
+    "ngc",
+    "neogeopocketcolor",
+    "neo geo pocket color",
+    "neo-geo pocket color"
+  ],
+  "defaultEmulator": "retroarch",
+  "tileBg": "#2A1A2E",
+  "tileFg": "#FF8AD8",
+  "iconPath": "M14 8h36a4 4 0 0 1 4 4v40a4 4 0 0 1 -4 4h-36a4 4 0 0 1 -4 -4v-40a4 4 0 0 1 4 -4zM18 14h28v20h-28zM22 44a4 4 0 1 0 8 0a4 4 0 1 0 -8 0zM38 42h8M42 38v8M24 20h8v8h-8z"
+}

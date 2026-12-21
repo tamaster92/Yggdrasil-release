@@ -1,0 +1,19 @@
+# Yaba Sanshiro 2 Pro (Sega Saturn), the paid Play Store build by devMiyax: package org.devmiyax.yabasanshioro2.pro (from store listings, not
+# yet checked on a Thor). The free build (org.devmiyax.yabasanshioro2) only starts a game from its own list: a launch from another app is a Pro
+# feature, and it closes with "requires a pro subscription". This profile opens the Pro build the way Cocoon opens it: a VIEW intent to
+# org.uoyabause.android.Yabause with a clip that grants read access to the game file, in a new task, and the plain game path in the
+# "org.uoyabause.android.FileNameUri" extra. Not tested with the Pro build. It runs without a BIOS (built-in HLE), and uses a Saturn BIOS from
+# its own settings if you add one. Installed from the Play Store, so there is no download link here.
+id: yabasanshiro2
+name: Yaba Sanshiro 2 Pro
+package: org.devmiyax.yabasanshioro2.pro
+verified: false
+systems: [saturn]
+source:
+  store: play
+launch:
+  activity: org.uoyabause.android.Yabause
+  action: android.intent.action.VIEW
+  data: clip
+extras:
+  org.uoyabause.android.FileNameUri: "{path}"

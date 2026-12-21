@@ -1,0 +1,15 @@
+# hakuX (original Xbox), a fork of xemu for Android. Releases come from github.com/rfandango/hakuX, about 7 MB.
+# LauncherActivity is the exported entry: it takes the game as VIEW data (a file or content link) and hands over to MainActivity.
+id: hakux
+name: hakuX
+package: com.rfandango.haku_x
+systems: [xbox]
+source:
+  url: https://github.com/rfandango/hakuX/releases/download/v1.3.0/hakuX-1.3.0.apk
+  sizeMb: 7
+  github: rfandango/hakuX
+  asset: hakuX-.*\.apk
+launch:
+  activity: com.rfandango.haku_x.LauncherActivity
+  action: android.intent.action.VIEW
+  data: content

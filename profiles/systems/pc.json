@@ -1,0 +1,36 @@
+{
+  "id": "pc",
+  "screenscraperId": 138,
+  "name": "PC Games",
+  "maker": "Various",
+  "year": 1981,
+  "extensions": [
+    "steam",
+    "epic",
+    "gog",
+    "amazon",
+    "xbox",
+    "ubisoft",
+    "ea",
+    "rockstar",
+    "battlenet",
+    "itch",
+    "gamejolt",
+    "pcgame",
+    "droiddeck",
+    "steamappid"
+  ],
+  "folderAliases": [
+    "pc",
+    "windows",
+    "pc games",
+    "pcgames",
+    "steam",
+    "pc windows",
+    "droiddeck"
+  ],
+  "defaultEmulator": "droiddeck",
+  "tileBg": "#1B2A2E",
+  "tileFg": "#7FD6C8",
+  "iconPath": "M8 12h48a2 2 0 0 1 2 2v28a2 2 0 0 1 -2 2h-48a2 2 0 0 1 -2 -2v-28a2 2 0 0 1 2 -2zM24 52h16M32 44v8M12 18h40v20h-40z"
+}

@@ -1,0 +1,17 @@
+# melonDS (Nintendo DS), rafaelvcaetano's Android port: github.com/rafaelvcaetano/melonDS-android, GPL-3.0. WatermelonDS is a fork of it, so
+# the launch is the same: its exported EmulatorActivity takes the action <package>.LAUNCH_ROM with the game as a document link inside the ROM
+# folder added in the app (Settings, ROM search directories). It runs on one screen; WatermelonDS adds the dual-screen layout. Booted a
+# game on the Thor from Yggdrasil. The package me.magnum.melonds is read from the project's build file.
+id: melonds
+name: melonDS
+package: me.magnum.melonds
+systems: [nds]
+source:
+  url: https://github.com/rafaelvcaetano/melonDS-android/releases/download/2.0.1/app-gitHub-prod-release.apk
+  sizeMb: 21
+  github: rafaelvcaetano/melonDS-android
+  asset: app-gitHub-prod-release\.apk
+launch:
+  activity: me.magnum.melonds.ui.emulator.EmulatorActivity
+  action: me.magnum.melonds.LAUNCH_ROM
+  data: tree

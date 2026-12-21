@@ -1,0 +1,21 @@
+{
+  "id": "psp",
+  "screenscraperId": 61,
+  "name": "PSP",
+  "maker": "Sony",
+  "year": 2004,
+  "extensions": [
+    "iso",
+    "cso",
+    "pbp"
+  ],
+  "folderAliases": [
+    "psp",
+    "playstation portable",
+    "sony psp"
+  ],
+  "defaultEmulator": "ppsspp",
+  "tileBg": "#17474F",
+  "tileFg": "#7FD8E4",
+  "iconPath": "M12 21h40a7 7 0 0 1 7 7v10a7 7 0 0 1 -7 7h-40a7 7 0 0 1 -7 -7v-10a7 7 0 0 1 7 -7zM22 26h20a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-20a2 2 0 0 1 -2 -2v-10a2 2 0 0 1 2 -2zM12 30l0 6M9 33l6 0M48.5 33a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0z"
+}

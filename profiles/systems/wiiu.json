@@ -1,0 +1,22 @@
+{
+  "id": "wiiu",
+  "screenscraperId": 18,
+  "name": "Wii U",
+  "maker": "Nintendo",
+  "year": 2012,
+  "extensions": [
+    "wua",
+    "wud",
+    "wux",
+    "wuhb"
+  ],
+  "folderAliases": [
+    "wiiu",
+    "wii u",
+    "nintendo wii u"
+  ],
+  "defaultEmulator": "cemu",
+  "tileBg": "#143B52",
+  "tileFg": "#7FD3F5",
+  "iconPath": "M10 16h44a4 4 0 0 1 4 4v24a4 4 0 0 1 -4 4h-44a4 4 0 0 1 -4 -4v-24a4 4 0 0 1 4 -4zM14 22h36a2 2 0 0 1 2 2v16a2 2 0 0 1 -2 2h-36a2 2 0 0 1 -2 -2v-16a2 2 0 0 1 2 -2z"
+}

@@ -1,0 +1,19 @@
+# Vita3K (PS Vita), the official Android build: github.com/Vita3K/Vita3K, GPL-2.0. The download is the project's rolling "continuous"
+# release (android-latest.apk, about 30 MB), so it always fetches the newest build. Read from its source: Emulator is the exported game activity
+# and starts the title named in a title_id string extra, the same way Vita3K+ (its fork) does. Games are not started from a file: they have
+# to be installed inside Vita3K first (Install), with the firmware set up. A Vita game in ROMs/vita is a small shortcut file (.dpt) holding the
+# title id, and {titleid} is filled from it. The app id is org.vita3k.emulator, so it sits next to Vita3K+ (org.vita3kplus.emulator).
+id: vita3k
+name: Vita3K
+package: org.vita3k.emulator
+systems: [vita]
+source:
+  url: https://github.com/Vita3K/Vita3K/releases/download/continuous/android-latest.apk
+  sizeMb: 29
+  github: Vita3K/Vita3K
+  asset: android-latest\.apk
+launch:
+  activity: org.vita3k.emulator.Emulator
+  data: none
+extras:
+  title_id: "{titleid}"

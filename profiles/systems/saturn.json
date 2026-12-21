@@ -1,0 +1,23 @@
+{
+  "id": "saturn",
+  "screenscraperId": 22,
+  "name": "Sega Saturn",
+  "maker": "Sega",
+  "year": 1994,
+  "extensions": [
+    "cue",
+    "chd",
+    "m3u",
+    "iso"
+  ],
+  "folderAliases": [
+    "saturn",
+    "sega saturn",
+    "segasaturn",
+    "sat"
+  ],
+  "defaultEmulator": "retroarch",
+  "tileBg": "#1E2236",
+  "tileFg": "#9FB0FF",
+  "iconPath": "M8 24q0 -6 6 -6h36q6 0 6 6v16q0 6 -6 6h-36q-6 0 -6 -6zM16 32a6 6 0 1 0 12 0a6 6 0 1 0 -12 0zM36 28h14M36 34h14M36 40h8"
+}

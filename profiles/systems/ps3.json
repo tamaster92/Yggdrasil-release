@@ -1,0 +1,20 @@
+{
+  "id": "ps3",
+  "screenscraperId": 59,
+  "name": "PlayStation 3",
+  "maker": "Sony",
+  "year": 2006,
+  "extensions": [
+    "iso"
+  ],
+  "folderAliases": [
+    "ps3",
+    "playstation3",
+    "playstation 3",
+    "sony playstation 3"
+  ],
+  "defaultEmulator": "armsx3",
+  "tileBg": "#1E2230",
+  "tileFg": "#B8C2E8",
+  "iconPath": "M14 22l8 0l8 20l-8 0zM34 22l16 0a6 6 0 0 1 0 12l-10 0M34 38l16 0"
+}

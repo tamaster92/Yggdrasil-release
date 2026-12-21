@@ -1,0 +1,98 @@
+# RetroArch (Atari 2600, NES, SNES, Master System, Genesis, Sega CD, Saturn, Game Boy, Game Boy Color, Game Boy Advance, and other core-based systems). Verified
+# on the Thor with the Snes9x core. NES uses the Mesen core, Master System, Game Gear, Genesis and Sega CD the Genesis Plus GX core, Sega 32X the PicoDrive core, Neo Geo Pocket and Color the Beetle NeoGeo Pocket core, WonderSwan and Color the Beetle WonderSwan core, Atari 7800 the ProSystem core, Atari Lynx the Beetle Lynx core, Virtual Boy the Beetle VB core, Neo Geo the FBNeo core, Saturn the Beetle Saturn core, Game Boy and Game Boy
+# Color the Gambatte core and Game Boy Advance the mGBA core, Atari 2600 the Stella (current) core. RetroArch must have them installed (Online Updater > Core Downloader). Sega CD also needs your own
+# Sega CD BIOS (bios_CD_U.bin, bios_CD_E.bin, bios_CD_J.bin) in RetroArch's system folder.
+id: retroarch
+name: RetroArch
+package: com.retroarch.aarch64
+systems: [atari2600, nes, snes, mastersystem, gamegear, genesis, sega32x, segacd, saturn, gb, gbc, gba, ngp, ngpc, wonderswan, wonderswancolor, atari7800, lynx, virtualboy, neogeo, dos, c64, amiga]
+# Official stable build from the libretro build server (64-bit ARM), about 184 MB.
+source:
+  url: https://buildbot.libretro.com/stable/1.22.2/android/RetroArch_aarch64.apk
+  sizeMb: 184
+  buildbot: RetroArch_aarch64.apk
+launch:
+  activity: com.retroarch.browser.retroactivity.RetroActivityFuture
+extras:
+  ROM: "{path}"
+  LIBRETRO: "{core}"
+  CONFIGFILE: /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
+cores:
+  atari2600: /data/user/0/com.retroarch.aarch64/cores/stella_libretro_android.so
+  nes: /data/user/0/com.retroarch.aarch64/cores/mesen_libretro_android.so
+  mastersystem: /data/user/0/com.retroarch.aarch64/cores/genesis_plus_gx_libretro_android.so
+  gamegear: /data/user/0/com.retroarch.aarch64/cores/genesis_plus_gx_libretro_android.so
+  genesis: /data/user/0/com.retroarch.aarch64/cores/genesis_plus_gx_libretro_android.so
+  sega32x: /data/user/0/com.retroarch.aarch64/cores/picodrive_libretro_android.so
+  segacd: /data/user/0/com.retroarch.aarch64/cores/genesis_plus_gx_libretro_android.so
+  saturn: /data/user/0/com.retroarch.aarch64/cores/mednafen_saturn_libretro_android.so
+  snes: /data/user/0/com.retroarch.aarch64/cores/snes9x_libretro_android.so
+  gb: /data/user/0/com.retroarch.aarch64/cores/gambatte_libretro_android.so
+  gbc: /data/user/0/com.retroarch.aarch64/cores/gambatte_libretro_android.so
+  gba: /data/user/0/com.retroarch.aarch64/cores/mgba_libretro_android.so
+  ngp: /data/user/0/com.retroarch.aarch64/cores/mednafen_ngp_libretro_android.so
+  ngpc: /data/user/0/com.retroarch.aarch64/cores/mednafen_ngp_libretro_android.so
+  wonderswan: /data/user/0/com.retroarch.aarch64/cores/mednafen_wswan_libretro_android.so
+  wonderswancolor: /data/user/0/com.retroarch.aarch64/cores/mednafen_wswan_libretro_android.so
+  atari7800: /data/user/0/com.retroarch.aarch64/cores/prosystem_libretro_android.so
+  lynx: /data/user/0/com.retroarch.aarch64/cores/mednafen_lynx_libretro_android.so
+  virtualboy: /data/user/0/com.retroarch.aarch64/cores/mednafen_vb_libretro_android.so
+  neogeo: /data/user/0/com.retroarch.aarch64/cores/fbneo_libretro_android.so
+  dos: /data/user/0/com.retroarch.aarch64/cores/dosbox_pure_libretro_android.so
+  c64: /data/user/0/com.retroarch.aarch64/cores/vice_x64sc_libretro_android.so
+  amiga: /data/user/0/com.retroarch.aarch64/cores/puae_libretro_android.so
+  # More than one core for a system: "system.name" lines. Each becomes its own choice in Change emulator, "RetroArch · <title>", with the id retroarch-<name>.
+  # The lines above are the default core of each system. Cores come from RetroArch's Online Updater > Core Downloader.
+  arcade.mame2003plus: /data/user/0/com.retroarch.aarch64/cores/mame2003_plus_libretro_android.so
+  arcade.fbneo: /data/user/0/com.retroarch.aarch64/cores/fbneo_libretro_android.so
+  tg16.pcefast: /data/user/0/com.retroarch.aarch64/cores/mednafen_pce_fast_libretro_android.so
+  tg16.pce: /data/user/0/com.retroarch.aarch64/cores/mednafen_pce_libretro_android.so
+  gamegear.gearsystem: /data/user/0/com.retroarch.aarch64/cores/gearsystem_libretro_android.so
+  gb.sameboy: /data/user/0/com.retroarch.aarch64/cores/sameboy_libretro_android.so
+  gbc.sameboy: /data/user/0/com.retroarch.aarch64/cores/sameboy_libretro_android.so
+  nes.fceumm: /data/user/0/com.retroarch.aarch64/cores/fceumm_libretro_android.so
+  nes.nestopia: /data/user/0/com.retroarch.aarch64/cores/nestopia_libretro_android.so
+  snes.bsnes: /data/user/0/com.retroarch.aarch64/cores/bsnes_libretro_android.so
+  genesis.blastem: /data/user/0/com.retroarch.aarch64/cores/blastem_libretro_android.so
+  genesis.picodrive: /data/user/0/com.retroarch.aarch64/cores/picodrive_libretro_android.so
+  mastersystem.picodrive: /data/user/0/com.retroarch.aarch64/cores/picodrive_libretro_android.so
+  segacd.picodrive: /data/user/0/com.retroarch.aarch64/cores/picodrive_libretro_android.so
+  gb.gearboy: /data/user/0/com.retroarch.aarch64/cores/gearboy_libretro_android.so
+  gbc.gearboy: /data/user/0/com.retroarch.aarch64/cores/gearboy_libretro_android.so
+  gba.gpsp: /data/user/0/com.retroarch.aarch64/cores/gpsp_libretro_android.so
+  gba.vbam: /data/user/0/com.retroarch.aarch64/cores/vbam_libretro_android.so
+  n64.mupen64plusnext: /data/user/0/com.retroarch.aarch64/cores/mupen64plus_next_gles3_libretro_android.so
+  ps1.pcsxrearmed: /data/user/0/com.retroarch.aarch64/cores/pcsx_rearmed_libretro_android.so
+  ps1.psxhw: /data/user/0/com.retroarch.aarch64/cores/mednafen_psx_hw_libretro_android.so
+  saturn.yabasanshiro: /data/user/0/com.retroarch.aarch64/cores/yabasanshiro_libretro_android.so
+  atari2600.stella2014: /data/user/0/com.retroarch.aarch64/cores/stella2014_libretro_android.so
+  lynx.handy: /data/user/0/com.retroarch.aarch64/cores/handy_libretro_android.so
+  tg16.supergrafx: /data/user/0/com.retroarch.aarch64/cores/mednafen_supergrafx_libretro_android.so
+  nds.melonds: /data/user/0/com.retroarch.aarch64/cores/melonds_libretro_android.so
+  psp.ppsspp: /data/user/0/com.retroarch.aarch64/cores/ppsspp_libretro_android.so
+  dreamcast.flycast: /data/user/0/com.retroarch.aarch64/cores/flycast_libretro_android.so
+coreNames:
+  mame2003plus: MAME 2003-Plus
+  fbneo: FBNeo
+  pcefast: Beetle PCE Fast
+  pce: Beetle PCE
+  gearsystem: Gearsystem
+  sameboy: SameBoy
+  fceumm: FCEUmm
+  nestopia: Nestopia
+  bsnes: bsnes
+  blastem: BlastEm
+  picodrive: PicoDrive
+  gearboy: Gearboy
+  gpsp: gpSP
+  vbam: VBA-M
+  mupen64plusnext: Mupen64Plus-Next
+  pcsxrearmed: PCSX ReARMed
+  psxhw: Beetle PSX HW
+  yabasanshiro: Yabasanshiro
+  stella2014: Stella 2014
+  handy: Handy
+  supergrafx: Beetle SuperGrafx
+  melonds: melonDS
+  ppsspp: PPSSPP
+  flycast: Flycast

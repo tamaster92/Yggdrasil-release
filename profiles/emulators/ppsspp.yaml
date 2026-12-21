@@ -1,0 +1,12 @@
+# PPSSPP (PSP). Apps cannot send file:// URIs (FileUriExposedException), so the ROM goes as a granted content URI.
+id: ppsspp
+name: PPSSPP
+package: org.ppsspp.ppsspp
+systems: [psp]
+source:
+  store: play
+  tag: hrydgard/ppsspp
+launch:
+  activity: org.ppsspp.ppsspp.PpssppActivity
+  action: android.intent.action.VIEW
+  data: content

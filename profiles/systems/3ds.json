@@ -1,0 +1,28 @@
+{
+  "id": "3ds",
+  "screenscraperId": 17,
+  "name": "Nintendo 3DS",
+  "dualScreen": true,
+  "maker": "Nintendo",
+  "year": 2011,
+  "extensions": [
+    "3ds",
+    "cci",
+    "cxi",
+    "3dsx",
+    "app",
+    "zcci",
+    "zcxi",
+    "z3dsx"
+  ],
+  "folderAliases": [
+    "3ds",
+    "n3ds",
+    "nintendo3ds",
+    "nintendo 3ds"
+  ],
+  "defaultEmulator": "azahar-rf",
+  "tileBg": "#5A1F2B",
+  "tileFg": "#FF9AA8",
+  "iconPath": "M12 8h40a5 5 0 0 1 5 5v17a5 5 0 0 1 -5 5h-40a5 5 0 0 1 -5 -5v-17a5 5 0 0 1 5 -5zM17 13h30a2 2 0 0 1 2 2v13a2 2 0 0 1 -2 2h-30a2 2 0 0 1 -2 -2v-13a2 2 0 0 1 2 -2zM12 39h40a5 5 0 0 1 5 5v7a5 5 0 0 1 -5 5h-40a5 5 0 0 1 -5 -5v-7a5 5 0 0 1 5 -5zM20 47.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0zM39 47.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0z"
+}

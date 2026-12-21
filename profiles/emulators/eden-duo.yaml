@@ -1,0 +1,19 @@
+# Eden Duo (Nintendo Switch), igawa6's fork of Eden with companion screens for the Thor's bottom display: github.com/igawa6/eden-duo, GPL-3.0.
+# The release APK installs as its own app, dev.igawa6.edenduo (read from the APK), so it sits next to Eden and the two do not replace each other
+# (the project's build file names the same id as Eden, but the release build does not use it). It keeps Eden's game activity and its tree-document
+# launch: the game folder must be added in Eden Duo (Settings, game folders) and your own keys and firmware set up there. It asks for all-files
+# access. Booted a game on the Thor from Yggdrasil.
+id: eden-duo
+name: Eden Duo
+package: dev.igawa6.edenduo
+systems: [switch]
+source:
+  url: https://github.com/igawa6/eden-duo/releases/download/v1.4.2/EdenDuo-1.4.2.apk
+  sizeMb: 23
+  github: igawa6/eden-duo
+  asset: EdenDuo-.*\.apk
+extensions: [nsp, xci]
+launch:
+  activity: org.yuzu.yuzu_emu.activities.EmulationActivity
+  action: android.intent.action.VIEW
+  data: tree

@@ -1,0 +1,21 @@
+# ARMFlash (Flashpoint Archive for Android, native ARM64): github.com/jpolo1224/ARMFlash, GPL-3.0. Releases are about 85 MB, and it downloads
+# the Flashpoint game database (about 470 MB) and your games on first use. Flash and HTML5 games play in the app; Shockwave, Java and PopCap games
+# run Flashpoint's Windows players under Wine and Box64 after a one-time download in Config. Read from its source (Frontend.kt, LinkActivity):
+# Config > Frontends writes one small "Title [Platform].armflash" text file per game (a line "id=<Flashpoint id>"), and the exported LinkActivity
+# opens a VIEW of such a file as a content link. Set the export folder to a Yggdrasil web folder, for example ROMs/web/flash.
+# App id com.armsx.flasharm (the code namespace is com.armsx.flashpoint). It sits next to Swiff, which stays the Web default. Booted a game
+# on the Thor from Yggdrasil.
+id: armflash
+name: ARMFlash
+package: com.armsx.flasharm
+systems: [web]
+extensions: [armflash]
+source:
+  url: https://github.com/jpolo1224/ARMFlash/releases/download/1.6/ARMFlash-1.6.apk
+  sizeMb: 85
+  github: jpolo1224/ARMFlash
+  asset: ARMFlash-.*\.apk
+launch:
+  activity: com.armsx.flashpoint.LinkActivity
+  action: android.intent.action.VIEW
+  data: content

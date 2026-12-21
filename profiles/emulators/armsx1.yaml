@@ -1,0 +1,16 @@
+# ARMSX1 (PS1), the PlayStation sibling of ARMSX2: github.com/ARMSX2/ARMSX1. It uses the same game activity (com.armsx2.Main) as ARMSX2, whose
+# profile boots a game from a granted content link (a file link only opens its library). Booted a game on the Thor from Yggdrasil.
+# It needs a PS1 BIOS, added inside the app.
+id: armsx1
+name: ARMSX1
+package: com.nanodata.armsx
+systems: [ps1]
+source:
+  url: https://github.com/ARMSX2/ARMSX1/releases/download/0.7.1/ARMSX1-0.7.1.apk
+  sizeMb: 65
+  github: ARMSX2/ARMSX1
+  asset: ARMSX1-.*\.apk
+launch:
+  activity: com.armsx2.Main
+  action: android.intent.action.VIEW
+  data: content

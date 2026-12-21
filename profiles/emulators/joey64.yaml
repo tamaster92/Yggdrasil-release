@@ -1,0 +1,16 @@
+# Joey64 (Nintendo 64), github.com/JoeysRetroHandhelds/Joey64, GPL-3.0. Releases are about 49 MB.
+# Its README documents the launch: MainActivity, action VIEW, and the game as a granted content:// link. It ignores extras and cannot
+# open file:// links. It reads .z64, .n64 and .v64 (also zipped) and 64DD .ndd disks, which need an IPL BIOS set up inside Joey64.
+id: joey64
+name: Joey64
+package: com.joeysretro.joey64
+systems: [n64]
+source:
+  url: https://github.com/JoeysRetroHandhelds/Joey64/releases/download/v0.2.17/Joey64-0.2.17.apk
+  sizeMb: 49
+  github: JoeysRetroHandhelds/Joey64
+  asset: Joey64-.*\.apk
+launch:
+  activity: com.joeysretro.joey64.MainActivity
+  action: android.intent.action.VIEW
+  data: content

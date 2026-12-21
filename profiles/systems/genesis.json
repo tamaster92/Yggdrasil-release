@@ -1,0 +1,25 @@
+{
+  "id": "genesis",
+  "screenscraperId": 1,
+  "name": "Sega Genesis",
+  "maker": "Sega",
+  "year": 1988,
+  "extensions": [
+    "md",
+    "gen",
+    "smd",
+    "bin"
+  ],
+  "folderAliases": [
+    "genesis",
+    "megadrive",
+    "mega drive",
+    "sega genesis",
+    "sega mega drive",
+    "md"
+  ],
+  "defaultEmulator": "retroarch",
+  "tileBg": "#1C2638",
+  "tileFg": "#78A8FF",
+  "iconPath": "M6 26q0 -6 8 -6h36q8 0 8 6v8q0 6 -6 6h-8q-4 0 -6 -4h-10q-2 4 -6 4h-8q-6 0 -6 -6zM15 30h10M20 25v10M38 30a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0zM45 28a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0zM51 30a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0z"
+}

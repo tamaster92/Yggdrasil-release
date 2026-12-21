@@ -1,0 +1,146 @@
+[
+ {
+  "title": "Snes9x", "file": "snes9x_libretro_android.so","systems": ["snes"]
+ },
+ {
+  "title": "bsnes", "file": "bsnes_libretro_android.so","systems": ["snes"]
+ },
+ {
+  "title": "Snes9x 2010", "file": "snes9x2010_libretro_android.so","systems": ["snes"]
+ },
+ {
+  "title": "Mesen-S", "file": "mesen-s_libretro_android.so","systems": ["snes", "gb", "gbc"]
+ },
+ {
+  "title": "Mesen", "file": "mesen_libretro_android.so","systems": ["nes"]
+ },
+ {
+  "title": "FCEUmm", "file": "fceumm_libretro_android.so","systems": ["nes"]
+ },
+ {
+  "title": "Nestopia UE", "file": "nestopia_libretro_android.so","systems": ["nes"]
+ },
+ {
+  "title": "QuickNES", "file": "quicknes_libretro_android.so","systems": ["nes"]
+ },
+ {
+  "title": "Gambatte", "file": "gambatte_libretro_android.so","systems": ["gb", "gbc"]
+ },
+ {
+  "title": "SameBoy", "file": "sameboy_libretro_android.so","systems": ["gb", "gbc"]
+ },
+ {
+  "title": "Gearboy", "file": "gearboy_libretro_android.so","systems": ["gb", "gbc"]
+ },
+ {
+  "title": "TGB Dual", "file": "tgbdual_libretro_android.so","systems": ["gb", "gbc"]
+ },
+ {
+  "title": "mGBA", "file": "mgba_libretro_android.so","systems": ["gba", "gb", "gbc"]
+ },
+ {
+  "title": "gpSP", "file": "gpsp_libretro_android.so","systems": ["gba"]
+ },
+ {
+  "title": "VBA Next", "file": "vba_next_libretro_android.so","systems": ["gba"]
+ },
+ {
+  "title": "Mupen64Plus-Next", "file": "mupen64plus_next_gles3_libretro_android.so","systems": ["n64"]
+ },
+ {
+  "title": "ParaLLEl N64", "file": "parallel_n64_libretro_android.so","systems": ["n64"]
+ },
+ {
+  "title": "melonDS", "file": "melonds_libretro_android.so","systems": ["nds"]
+ },
+ {
+  "title": "DeSmuME", "file": "desmume_libretro_android.so","systems": ["nds"]
+ },
+ {
+  "title": "melonDS DS", "file": "melondsds_libretro_android.so","systems": ["nds"]
+ },
+ {
+  "title": "Genesis Plus GX", "file": "genesis_plus_gx_libretro_android.so","systems": ["genesis", "segacd", "mastersystem", "gamegear"]
+ },
+ {
+  "title": "PicoDrive", "file": "picodrive_libretro_android.so","systems": ["genesis", "sega32x", "segacd", "mastersystem"]
+ },
+ {
+  "title": "Gearsystem", "file": "gearsystem_libretro_android.so","systems": ["mastersystem", "gamegear"]
+ },
+ {
+  "title": "Beetle PSX", "file": "mednafen_psx_libretro_android.so","systems": ["ps1"]
+ },
+ {
+  "title": "PCSX ReARMed", "file": "pcsx_rearmed_libretro_android.so","systems": ["ps1"]
+ },
+ {
+  "title": "SwanStation", "file": "swanstation_libretro_android.so","systems": ["ps1"]
+ },
+ {
+  "title": "Yabasanshiro", "file": "yabasanshiro_libretro_android.so","systems": ["saturn"]
+ },
+ {
+  "title": "Yabause", "file": "yabause_libretro_android.so","systems": ["saturn"]
+ },
+ {
+  "title": "Beetle Saturn", "file": "mednafen_saturn_libretro_android.so","systems": ["saturn"]
+ },
+ {
+  "title": "Flycast", "file": "flycast_libretro_android.so","systems": ["dreamcast", "arcade"]
+ },
+ {
+  "title": "PPSSPP", "file": "ppsspp_libretro_android.so","systems": ["psp"]
+ },
+ {
+  "title": "Dolphin", "file": "dolphin_libretro_android.so","systems": ["gamecube", "wii"]
+ },
+ {
+  "title": "Beetle PCE Fast", "file": "mednafen_pce_fast_libretro_android.so","systems": ["tg16"]
+ },
+ {
+  "title": "Beetle PCE", "file": "mednafen_pce_libretro_android.so","systems": ["tg16"]
+ },
+ {
+  "title": "Beetle SuperGrafx", "file": "mednafen_supergrafx_libretro_android.so","systems": ["tg16"]
+ },
+ {
+  "title": "Beetle NeoGeo Pocket", "file": "mednafen_ngp_libretro_android.so","systems": ["ngp", "ngpc"]
+ },
+ {
+  "title": "RACE", "file": "race_libretro_android.so","systems": ["ngp", "ngpc"]
+ },
+ {
+  "title": "Beetle WonderSwan", "file": "mednafen_wswan_libretro_android.so","systems": ["wonderswan", "wonderswancolor"]
+ },
+ {
+  "title": "Beetle Lynx", "file": "mednafen_lynx_libretro_android.so","systems": ["lynx"]
+ },
+ {
+  "title": "Handy", "file": "handy_libretro_android.so","systems": ["lynx"]
+ },
+ {
+  "title": "Beetle VB", "file": "mednafen_vb_libretro_android.so","systems": ["virtualboy"]
+ },
+ {
+  "title": "ProSystem", "file": "prosystem_libretro_android.so","systems": ["atari7800"]
+ },
+ {
+  "title": "Stella", "file": "stella_libretro_android.so","systems": ["atari2600"]
+ },
+ {
+  "title": "Stella 2014", "file": "stella2014_libretro_android.so","systems": ["atari2600"]
+ },
+ {
+  "title": "FBNeo", "file": "fbneo_libretro_android.so","systems": ["arcade", "neogeo"]
+ },
+ {
+  "title": "MAME 2003-Plus", "file": "mame2003_plus_libretro_android.so","systems": ["arcade"]
+ },
+ {
+  "title": "MAME", "file": "mame_libretro_android.so","systems": ["arcade"]
+ },
+ {
+  "title": "Geolith", "file": "geolith_libretro_android.so","systems": ["neogeo"]
+ }
+]

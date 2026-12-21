@@ -1,0 +1,21 @@
+{
+  "id": "vita",
+  "screenscraperId": 62,
+  "name": "PS Vita",
+  "maker": "Sony",
+  "year": 2011,
+  "extensions": [
+    "dpt"
+  ],
+  "folderAliases": [
+    "vita",
+    "psvita",
+    "ps vita",
+    "playstation vita",
+    "sony playstation vita"
+  ],
+  "defaultEmulator": "vita3k-plus",
+  "tileBg": "#1C2B4A",
+  "tileFg": "#8FB4F0",
+  "iconPath": "M10 22h44a6 6 0 0 1 6 6v8a6 6 0 0 1 -6 6h-44a6 6 0 0 1 -6 -6v-8a6 6 0 0 1 6 -6zM20 26h24a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-24a2 2 0 0 1 -2 -2v-8a2 2 0 0 1 2 -2z"
+}

@@ -1,0 +1,16 @@
+# Azahar (Nintendo 3DS), the official upstream emulator. Stable vanilla release APK from the project's GitHub page, about 49 MB.
+# Not the same app as Azahar RF (the rfandango fork) or an older Azahar from before the package name changed.
+id: azahar
+name: Azahar
+package: org.azahar_emu.azahar
+systems: [3ds]
+source:
+  url: https://github.com/azahar-emu/azahar/releases/download/2127.1.1/azahar-android-vanilla-2127.1.1.apk
+  sizeMb: 49
+  github: azahar-emu/azahar
+  asset: azahar-android-vanilla-.*\.apk
+# EmulationActivity takes the game as the intent data (read through a content link) or as a SelectedGame extra.
+launch:
+  activity: org.citra.citra_emu.activities.EmulationActivity
+  action: android.intent.action.VIEW
+  data: content

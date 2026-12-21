@@ -1,0 +1,28 @@
+{
+  "id": "dos",
+  "screenscraperId": 135,
+  "name": "MS-DOS",
+  "maker": "Microsoft",
+  "year": 1981,
+  "extensions": [
+    "zip",
+    "dosz",
+    "conf",
+    "exe",
+    "com",
+    "bat",
+    "iso",
+    "cue"
+  ],
+  "folderAliases": [
+    "dos",
+    "msdos",
+    "ms-dos",
+    "ms dos",
+    "dosbox"
+  ],
+  "defaultEmulator": "retroarch",
+  "tileBg": "#16202A",
+  "tileFg": "#7FD1B9",
+  "iconPath": "M8 10h48a4 4 0 0 1 4 4v28a4 4 0 0 1 -4 4h-48a4 4 0 0 1 -4 -4v-28a4 4 0 0 1 4 -4zM12 16l10 8l-10 8zM26 32h14M20 50h24"
+}

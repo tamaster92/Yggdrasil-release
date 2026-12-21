@@ -1,0 +1,19 @@
+# Peanuts Native (Nintendo Switch): github.com/igawa6/peanuts-native, GPL-3.0. Not an emulator: it builds each game you own into an Android app.
+# It needs your own prod.keys, firmware and game dump, All files access, and a Build per game (5 to 40 minutes on the Thor).
+# Yggdrasil lists the Frontend folder's entries (Settings > Library > Frontend folder in Peanuts writes "<name> [<title ID>].nutshell" for each game
+# that is ready) and hands one back to the app's fixed-name launch alias, dev.peanuts.launch.LaunchActivity (FRONTENDS.md), as ACTION_VIEW data.
+# The app reads the title ID from the entry's name. The application ID below (dev.nxnative.android.peanuts) comes from its manifest.
+id: peanuts
+name: Peanuts Native
+package: dev.nxnative.android.peanuts
+systems: [switch]
+extensions: [nutshell]
+source:
+  url: https://github.com/igawa6/peanuts-native/releases/download/v0.2.2.1-1/PeanutsNative-0.2.2.1.apk
+  sizeMb: 36
+  github: igawa6/peanuts-native
+  asset: PeanutsNative-.*\.apk
+launch:
+  activity: dev.peanuts.launch.LaunchActivity
+  action: android.intent.action.VIEW
+  data: content

@@ -1,0 +1,20 @@
+# Eden (Nintendo Switch), the Android build of the yuzu successor: git.eden-emu.dev/eden-emu/eden. Setup downloads the standard build from stable.eden-emu.dev (the Genshin Spoof and Legacy builds are not used).
+# Peanuts Native handles Switch games you have built; Eden opens the plain .nsp and .xci files. Yggdrasil lists each .nsp or .xci that is a base
+# game and has no Peanuts entry, and the launcher opens each file with the emulator whose extensions list contains its extension.
+# EmulationActivity is exported and takes a VIEW intent. Eden only opens a game as a document inside a folder it has been given access to
+# (Eden > Settings > game folders > add the switch folder), so the game goes as a tree document link; a plain granted content:// link
+# makes it say "No game found". The link must spell the folders as they are on disk. It needs your own keys and firmware set up in Eden.
+id: eden
+name: Eden
+package: dev.eden.eden_emulator
+systems: [switch]
+source:
+  url: https://stable.eden-emu.dev/v0.2.1/Eden-Android-v0.2.1-standard.apk
+  sizeMb: 24
+  forgejo: git.eden-emu.dev/eden-emu/eden
+  asset: Eden-Android-.*-standard\.apk
+extensions: [nsp, xci]
+launch:
+  activity: org.yuzu.yuzu_emu.activities.EmulationActivity
+  action: android.intent.action.VIEW
+  data: tree

@@ -1,0 +1,18 @@
+# XenDroid (Xbox 360), the original Android port by rfandango. Releases come from github.com/rfandango/XenDroid, about 13 MB.
+# It installs as xendroid.compose and takes the same launch as Xendroid+ (xendroid-plus.yaml): a game_uri string extra holding a file:// link.
+# Xendroid+ installs as xendroid.compose.fork, so both can be installed at once and either can be chosen as the Xbox 360 emulator.
+id: xendroid
+name: XenDroid
+package: xendroid.compose
+systems: [x360]
+source:
+  url: https://github.com/rfandango/XenDroid/releases/download/XenDroid-c4f6863/XenDroid_Release_c4f6863.apk
+  sizeMb: 13
+  github: rfandango/XenDroid
+  asset: XenDroid_Release_.*\.apk
+launch:
+  activity: xendroid.compose.EmulatorHostActivity
+  action: xendroid.intent.action.xendroid
+  data: none
+extras:
+  game_uri: "{fileuri}"

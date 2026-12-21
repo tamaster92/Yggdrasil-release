@@ -1,0 +1,30 @@
+{
+  "id": "tg16",
+  "screenscraperId": 31,
+  "name": "TurboGrafx-16",
+  "maker": "NEC",
+  "year": 1987,
+  "extensions": [
+    "pce",
+    "cue",
+    "chd",
+    "zip",
+    "m3u"
+  ],
+  "folderAliases": [
+    "turbografx",
+    "turbografx-16",
+    "turbografx16",
+    "tg16",
+    "tg-16",
+    "pcengine",
+    "pc engine",
+    "pce",
+    "pcenginecd",
+    "tgcd"
+  ],
+  "defaultEmulator": "retroarch-pcefast",
+  "tileBg": "#2A2338",
+  "tileFg": "#C9A6FF",
+  "iconPath": "M14 12h36a4 4 0 0 1 4 4v32a4 4 0 0 1 -4 4h-36a4 4 0 0 1 -4 -4v-32a4 4 0 0 1 4 -4zM20 20h24v14h-24zM22 42h20"
+}

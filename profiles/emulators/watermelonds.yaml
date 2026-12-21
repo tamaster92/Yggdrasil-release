@@ -1,0 +1,17 @@
+# WatermelonDS (Nintendo DS), a melonDS fork for dual-screen handhelds. Its app id is me.magnum.melondualds.
+# Releases come from github.com/SapphireRhodonite/WatermelonDS, about 28 MB.
+id: watermelonds
+name: WatermelonDS
+package: me.magnum.melondualds
+systems: [nds]
+source:
+  url: https://github.com/SapphireRhodonite/WatermelonDS/releases/download/0.8.1/WatermelonDS-0.8.1.apk
+  sizeMb: 28
+  github: SapphireRhodonite/WatermelonDS
+  asset: WatermelonDS-.*\.apk
+# LAUNCH_ROM with the game as a document link inside the ROM folder added in WatermelonDS. A plain path or file link is refused
+# by 0.8.1 even for a game in that folder.
+launch:
+  activity: me.magnum.melonds.ui.emulator.EmulatorActivity
+  action: me.magnum.melondualds.LAUNCH_ROM
+  data: tree

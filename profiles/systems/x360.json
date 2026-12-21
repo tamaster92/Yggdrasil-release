@@ -1,0 +1,21 @@
+{
+  "id": "x360",
+  "screenscraperId": 33,
+  "name": "Xbox 360",
+  "maker": "Microsoft",
+  "year": 2005,
+  "extensions": [
+    "iso",
+    "xex"
+  ],
+  "folderAliases": [
+    "x360",
+    "xbox360",
+    "xbox 360",
+    "microsoft xbox 360"
+  ],
+  "defaultEmulator": "xendroid-plus",
+  "tileBg": "#1B3A1D",
+  "tileFg": "#B4F27A",
+  "iconPath": "M18 20a22 22 0 0 1 28 0M18 44a22 22 0 0 0 28 0M24 24l16 16M40 24l-16 16M32 14v6"
+}

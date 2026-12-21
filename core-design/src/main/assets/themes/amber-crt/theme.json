@@ -1,0 +1,26 @@
+{
+  "name": "Amber CRT",
+  "author": "Yggdrasil",
+  "version": 1,
+  "colors": {
+    "ground": "#080500",
+    "surface": "#120C02",
+    "surfaceRaised": "#1A1103",
+    "text": "#FFC857",
+    "textMuted": "#B88A2E",
+    "textSoft": "#E6B04A",
+    "accent": "#FFA000",
+    "danger": "#E5484D",
+    "surfaceHigh": "#2A1C05",
+    "track": "#4A3410"
+  },
+  "shape": {
+    "cornerRadius": 14,
+    "focusRingWidth": 3
+  },
+  "motion": {
+    "focusMillis": 200,
+    "heroCrossfadeMillis": 300,
+    "focusScale": 1.08
+  }
+}

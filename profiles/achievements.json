@@ -1,0 +1,11 @@
+[
+  {"id": "first_launch", "title": "First launch", "description": "Start a game from Yggdrasil", "rule": "launches", "target": 1},
+  {"id": "ten_games", "title": "Ten games played", "description": "Play ten different games", "rule": "games_played", "target": 10},
+  {"id": "fifty_games", "title": "Fifty games launched", "description": "Play fifty different games", "rule": "games_played", "target": 50},
+  {"id": "ten_hours", "title": "Ten hours played", "description": "Ten hours of play in total", "rule": "hours_played", "target": 10},
+  {"id": "streak_7", "title": "Seven-day streak", "description": "Play on seven days in a row", "rule": "streak_days", "target": 7},
+  {"id": "night_owl", "title": "Night owl", "description": "Start a game between midnight and 4 am", "rule": "night_session", "target": 1},
+  {"id": "collector_100", "title": "Collector", "description": "Have 100 games in the library", "rule": "library_size", "target": 100},
+  {"id": "setup_done", "title": "All set up", "description": "Finish the setup wizard", "rule": "setup_done", "target": 1},
+  {"id": "fully_scraped", "title": "Picture perfect", "description": "Get art for every game", "rule": "scraped_percent", "target": 100}
+]

@@ -1,0 +1,27 @@
+{
+  "id": "web",
+  "screenscraperId": 0,
+  "name": "Web",
+  "maker": "Various",
+  "year": 1996,
+  "extensions": [
+    "swiffid",
+    "armflash"
+  ],
+  "folderAliases": [
+    "web",
+    "web games",
+    "webgames",
+    "flash",
+    "html5",
+    "scratch",
+    "shockwave",
+    "java",
+    "swiff",
+    "armflash"
+  ],
+  "defaultEmulator": "swiff",
+  "tileBg": "#1A2540",
+  "tileFg": "#7FB2FF",
+  "iconPath": "M32 10a22 22 0 1 0 0.01 0zM10 32h44M32 10c-8 6 -8 38 0 44M32 10c8 6 8 38 0 44M14 21h36M14 43h36"
+}

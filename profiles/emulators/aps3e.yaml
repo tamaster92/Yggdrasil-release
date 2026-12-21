@@ -1,0 +1,18 @@
+# aps3e (PS3), an Android port of RPCS3: github.com/aenu1/aps3e. The free build is `aenu.aps3e`; a donation build `aenu.aps3e.premium`
+# exists on the Play Store and is not used here. The game goes in the "iso_uri" string extra, which the app opens through the content
+# resolver, so a file:// link works. It needs the PS3 firmware installed inside the app, which is not included. Booted a game on the Thor from Yggdrasil.
+id: aps3e
+name: aps3e
+package: aenu.aps3e
+systems: [ps3]
+source:
+  url: https://github.com/aenu1/aps3e/releases/download/2.44/2.44.apk
+  sizeMb: 40
+  github: aenu1/aps3e
+  asset: .*\.apk
+launch:
+  activity: aenu.aps3e.EmulatorActivity
+  action: android.intent.action.VIEW
+  data: none
+extras:
+  iso_uri: "{fileuri}"
